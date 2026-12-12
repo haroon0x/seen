@@ -8,10 +8,13 @@ use each one and how they should look in use.
 | File | Use it for |
 | --- | --- |
 | `assets/branding/logo.svg` | The main mark. Use it in the README, docs, and headers |
-| `assets/branding/mascot.svg` | See, the mascot. Use it sparingly, at a small size |
+| `assets/branding/mascot.png` | See, the mascot. Transparent PNG, use it sparingly at a small size |
+| `assets/branding/mascot-head.png` | Head crop of See for small sizes in the app (40px and up) |
+| `assets/branding/social-preview.svg` | GitHub social preview source, 1280x640. Convert to PNG at upload time (GitHub does not accept SVG there), and re-render it when the mascot changes |
 
-There is one logo file and one mascot file today. There are no dark or
-light variants.
+There is one logo file and one mascot with a head crop today. Brand files
+do not have dark or light variants, so place the mascot on paper ground or
+on a fixed paper chip in dark UI.
 
 ## Logo
 
@@ -21,19 +24,22 @@ small sizes, like the 72px use at the top of the README.
 
 ## Mascot: See
 
-See is a small round eye creature with a tiny sage wing, ink feet, and a
-warm paper frame card with two text lines on it.
+See is a miniature vinyl man: slick hair, strong jaw, black sunglasses,
+black turtleneck, arms crossed, a small laptop under one arm. Big head
+proportions keep him friendly. The stance keeps him cool.
 
 - See is calm and pays attention to small text.
-- See looks sideways, like it just noticed something on screen.
-- See keeps what it finds. The memory stays on the machine.
+- See keeps what he finds. The memory stays on the machine.
+- See is confident, not cute for its own sake.
 
-Use See beside a heading or next to a short block of text. Keep it small.
+Use See beside a heading or next to a short block of text. Keep it small
+(64px to 96px in docs). Never on security, privacy, error, or destructive
+surfaces.
 
 ## Palette
 
 The palette below matches the `:root` values in `web/src/styles.css`
-and the fills in `logo.svg` and `mascot.svg`.
+and the fills in `logo.svg`. The mascot is a rendered PNG in brand colors.
 
 | Role | Hex |
 | --- | --- |
@@ -77,6 +83,9 @@ Do:
 - Keep the logo square and give it a little clear space around it.
 - Use the mascot small, beside text, not as a large hero image.
 - Put both files on paper or surface ground.
+- In the app, the mascot head may appear on welcoming surfaces (splash,
+  first-run card, empty states) on a fixed paper chip. Never on security,
+  privacy, error, or destructive surfaces.
 
 Do not:
 

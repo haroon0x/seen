@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from "re
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   ArrowUp,
-  Bot,
   Loader2,
   MessageSquareText,
   Mic,
@@ -512,8 +511,8 @@ export function Ask() {
         <div className="chat-scroll">
           {messages.length === 0 ? (
             <div className="chat-empty">
-              <div className="chat-empty-mark">
-                <Bot size={26} strokeWidth={1.3} />
+              <div className="chat-empty-mark" style={{ background: "#fbf8f2" }}>
+                <img src="/mascot-head.png" alt="" width={40} height={40} style={{ borderRadius: 12 }} />
               </div>
               <h2 className="display">What should I remember?</h2>
 

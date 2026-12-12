@@ -105,8 +105,8 @@ export function UiProvider({ children }: { children: ReactNode }) {
 export function Splash({ message = "waking up" }: { message?: string }) {
   return (
     <div className="splash">
-      <div className="splash-mark">
-        <SeenMark size={54} />
+      <div className="splash-mark" style={{ background: "#fbf8f2", borderRadius: 999, padding: 6, display: "inline-flex" }}>
+        <img src="/mascot-head.png" alt="" width={64} height={64} style={{ borderRadius: 999 }} />
       </div>
       <div className="splash-word">seen</div>
       <div className="splash-status">{message}</div>

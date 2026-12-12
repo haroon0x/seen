@@ -1,20 +1,26 @@
-<p>
-  <img src="assets/branding/logo.svg" alt="Seen logo" width="72">
+<p align="center">
+  <img src="assets/branding/logo.svg" alt="Seen logo" width="88">
 </p>
 
-# Seen
+<h1 align="center">Seen</h1>
 
-Seen is a screen memory that saves the text from your foreground window,
-with no screenshots. It all stays in one SQLite file on your machine, and
-you bring your own model key if you want written answers.
+<p align="center">Your screen, remembered. Locally.</p>
+
+<p align="center">
+  <img src="assets/branding/mascot.png" alt="See, the Seen mascot" width="96" style="background:#f3eee5;border-radius:24px;padding:6px">
+</p>
+
+<p align="center">
+  <a href="https://github.com/haroon0x/seen/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/haroon0x/seen/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-d3462b.svg?labelColor=17130f"></a>
+</p>
+
+Seen is a screen memory that quietly saves the text from your foreground
+window, with no screenshots. It all stays in one SQLite file on your
+machine, and you bring your own model key if you want written answers.
 
 It's an open source screen memory inspired by Goldfish, written from
 scratch.
-
-<p>
-  <a href="https://github.com/haroon0x/seen/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/haroon0x/seen/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue.svg"></a>
-</p>
 
 ## Install
 
@@ -49,8 +55,6 @@ of `seen`. First start creates `~/.seen/` with the database, the config,
 and the API token.
 
 ## What it does
-
-<img src="assets/branding/mascot.svg" alt="See, the Seen mascot" width="64" align="right">
 
 - It captures window text as it changes, with no screenshots. It reads
   the app, the window title, and the readable text in the window.
