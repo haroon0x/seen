@@ -7,17 +7,15 @@ use each one and how they should look in use.
 
 | File | Use it for |
 | --- | --- |
-| `assets/branding/logo.svg` | The main mark. Use it in the README, docs, and headers |
-| `assets/branding/mascot.png` | See, the mascot. Transparent PNG for the app and docs on paper ground |
-| `assets/branding/mascot-card.png` | See on a paper background card, for README embeds where dark mode would swallow the black outfit |
-| `assets/branding/hero-banner.png` | Wide README hero banner, 1600x800, mascot in a vermilion ring on paper |
-| `assets/branding/demo-terminal.svg` | Terminal demo card built from real recorded output in `demo/demo.cast` |
+| `assets/branding/logo.svg` | The main mark. Use it in the app sidebar, favicon, and headers |
+| `assets/branding/mascot.png` | See, the mascot. Transparent PNG, works on any background |
 | `assets/branding/mascot-head.png` | Head crop of See for small sizes in the app (40px and up) |
 | `assets/branding/social-preview.svg` | GitHub social preview source, 1280x640. Convert to PNG at upload time (GitHub does not accept SVG there), and re-render it when the mascot changes |
 
-There is one logo file and one mascot with a head crop today. Brand files
-do not have dark or light variants, so place the mascot on paper ground or
-on a fixed paper chip in dark UI.
+There is one logo file and one mascot with a head crop today. The mascot
+is transparent, so it works on any background. In the app's dark theme the
+head crop sits on a fixed paper chip where the black outfit needs
+separation.
 
 ## Logo
 

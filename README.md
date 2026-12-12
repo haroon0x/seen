@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/hero-banner.png" alt="See, the Seen mascot" width="880">
+  <img src="assets/branding/mascot.png" alt="See, the Seen mascot" width="160">
 </p>
 
 <h1 align="center">Seen</h1>
@@ -79,12 +79,13 @@ the API token.
 - **Agents:** Coding agents can read the same memory over MCP (Model
   Context Protocol). The MCP tools are read-only.
 
-<p align="center">
-  <img src="assets/branding/demo-terminal.svg" alt="Seen terminal demo: seeding demo frames, then status, search, ask, and doctor output" width="760">
-</p>
+Once it is capturing, the terminal commands are short:
 
-Real terminal output from seeded fictional data. Full recording:
-[demo/demo.cast](demo/demo.cast).
+```bash
+seen search screen
+seen ask what was I working on
+seen doctor
+```
 
 ## Privacy
 
