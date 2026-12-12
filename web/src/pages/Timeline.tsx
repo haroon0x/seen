@@ -137,7 +137,7 @@ export function Timeline() {
               const expanded = openHour === hour.hour;
               return (
                 <article key={hour.hour} className={cx("hour-row", expanded && "is-open")}>
-                  <button type="button" className="hour-head" onClick={() => setOpenHour(expanded ? null : hour.hour)}>
+                  <button type="button" className="hour-head" aria-expanded={expanded} onClick={() => setOpenHour(expanded ? null : hour.hour)}>
                     <span className="hour-time">
                       <strong>{hourLabel(hour.hour)}</strong>
                       <em>{duration(hour.seconds)}</em>

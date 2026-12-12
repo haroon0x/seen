@@ -7,7 +7,13 @@ daemon's redaction is authoritative.
 
 ## Install on Windows
 
-Get the daemon token in WSL:
+Get the daemon token. On Windows, in PowerShell:
+
+```powershell
+Get-Content "$env:USERPROFILE\.seen\api-token"
+```
+
+In WSL:
 
 ```sh
 cat ~/.seen/api-token
@@ -136,66 +142,6 @@ desktop user's activity cannot leak into a journal row.
 - A token is required for POST. `-DryRun` and `preview.ps1` need no token.
 - The installer restricts `agent.json` and the agent directory to the current
   user with `icacls` when it can.
-
-## Agent actions (act.ps1)
-
-`act.ps1` is the execution half of the daemon's action broker. It is not a
-service and is not installed with the capture agent; the daemon launches it per
-approved action from the repo's `agent/windows/` directory:
-
-```powershell
-powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass `
-  -File .\agent\windows\act.ps1 -ActionBase64 <base64-json>
-```
-
-The payload is one base64 JSON object. It carries the frame app/title, the
-target control (index, role, name, value, screen rect) and the text, keys or
-submit flag. Actions are disabled by default and every action passes the
-daemon's policy, approval and audit path; `act.ps1` never decides anything on
-its own.
-
-```json
-{
-  "action": "click",
-  "app": "chrome",
-  "title": "Quarterly plan",
-  "element": {
-    "index": 4,
-    "role": "Button",
-    "name": "Save",
-    "value": "",
-    "rect": { "x": 120, "y": 340, "w": 96, "h": 28 }
-  }
-}
-```
-
-What it does:
-
-- Verifies the foreground process name and window title against the frame
-  before acting. A mismatch returns `window_changed` and nothing is touched.
-- Finds the target with a bounded control-view walk (400 nodes, depth 12, 3 s).
-  Role and name/value must agree when present, and the live rect must contain
-  the captured center or overlap it with IoU >= 0.3. No match returns
-  `target_not_found`; several equally good matches return `target_ambiguous`.
-- `click` uses InvokePattern when the control exposes it, otherwise SetFocus
-  plus a mouse click at the rect center and then restores the cursor.
-- `type` uses ValuePattern.SetValue when available, otherwise SetFocus plus
-  SendKeys with every reserved character escaped. `submit` adds ENTER.
-- `hotkey` validates the key set, then sends SendKeys to the foreground window.
-- Never screenshots, never reads the clipboard and never stores screen text.
-- Prints one ASCII JSON line, LF terminated, no BOM:
-  `{"ok":true,"detail":{...}}` or `{"ok":false,"error":"<code>"}`.
-
-Failure codes the daemon records: `uia_unavailable`, `bad_payload`,
-`unsupported_action`, `no_foreground_window`, `window_identity_missing`,
-`window_changed`, `ax_read_failed`, `target_not_found`, `target_ambiguous`,
-`unsupported_hotkey`, `focus_failed`, `mouse_click_failed`, `sendkeys_failed`,
-`text_too_long`, `action_failed`.
-
-`type_text` and `click_element` targets must come from a frame captured in
-the last 300 seconds; the daemon rejects older frames before launching this
-script. Do not edit an installed action script on a live machine to widen what
-it does: the daemon's policy and approval gate are the safety boundary.
 
 ## Privacy
 

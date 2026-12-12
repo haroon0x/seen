@@ -48,7 +48,7 @@
   --ink: #17130f;
   --ink-2: #3b332b;
   --muted: #7d7468;
-  --faint: #a89e91;
+  --faint: #716557;
   --line: rgba(23, 19, 15, 0.105);
   --line-strong: rgba(23, 19, 15, 0.18);
   --accent: #d3462b;
@@ -92,7 +92,7 @@
   --ink: #f1e9dc;
   --ink-2: #d5cabb;
   --muted: #998e80;
-  --faint: #6f665b;
+  --faint: #978a7b;
   --line: rgba(241, 233, 220, 0.1);
   --line-strong: rgba(241, 233, 220, 0.18);
   --accent: #ec6a4c;
@@ -363,6 +363,32 @@ code {
 .capture-pill:hover {
   border-color: var(--line-strong);
   background: var(--surface);
+}
+.capture-pill-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  color: inherit;
+}
+.capture-pill-toggle {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease);
+}
+.capture-pill-toggle:hover:not(:disabled) {
+  background: color-mix(in oklab, var(--ink) 6%, transparent);
+  color: var(--ink);
+}
+.capture-pill-toggle:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 .capture-dot {
   width: 7px;
@@ -1899,6 +1925,14 @@ code {
   font-size: 10px;
   color: var(--faint);
 }
+button.evidence-link {
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+button.evidence-link:hover {
+  color: var(--ink-2);
+}
 .inline-tools {
   display: flex;
   flex-wrap: wrap;
@@ -1952,6 +1986,16 @@ code {
   font-size: 11px;
   color: inherit;
   text-decoration: underline;
+}
+.chat-error-actions {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: none;
+}
+.chat-error-actions button {
+  margin-left: 0;
 }
 .message-error {
   font-size: 10.5px;
@@ -4948,9 +4992,6 @@ code {
 }
 
 @media (max-width: 520px) {
-  .topbar-actions .avatar {
-    display: none;
-  }
   .hero-sub {
     font-size: 13px;
   }
@@ -5567,6 +5608,53 @@ mark {
      composer (and the recorder strip above it) clear so the mic stays usable. */
   .composer-wrap {
     padding-bottom: 96px;
+  }
+}
+
+/* --- first run setup card (Today, zero frames) ---------------------------- */
+.first-run-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.first-run-title {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.first-run-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.first-run-steps li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+.first-run-command {
+  width: min(520px, 100%);
+  margin-top: 2px;
+}
+
+/* --- hover only controls: visible on focus and on touch ------------------- */
+.loop-row:focus-within .icon-btn,
+.thread-item:focus-within .thread-delete {
+  opacity: 1;
+}
+@media (pointer: coarse) {
+  .loop-row .icon-btn,
+  .thread-item .thread-delete {
+    opacity: 1;
   }
 }
 

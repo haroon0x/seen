@@ -58,7 +58,7 @@ const VOICE_DEFAULTS: VoiceSettings = { enabled: true, autoSend: true, speakRepl
 export function Ask() {
   const [params, setParams] = useSearchParams();
   const navigate = useNavigate();
-  const { toast } = useUi();
+  const { toast, openFrame } = useUi();
   const initialQuery = params.get("q") ?? "";
   const initialThread = params.get("thread") ?? null;
 
@@ -76,6 +76,7 @@ export function Ask() {
   const [voiceSettings, setVoiceSettings] = useState<VoiceSettings>(VOICE_DEFAULTS);
   const abortRef = useRef<AbortController | null>(null);
   const autoSent = useRef(false);
+  const lastSentRef = useRef("");
   const bottomRef = useRef<HTMLDivElement>(null);
   const textareaRef = useAutoResizeTextarea(input);
 
@@ -231,6 +232,7 @@ export function Ask() {
   async function send(raw?: string) {
     const message = (raw ?? input).trim();
     if (!message || streaming) return;
+    lastSentRef.current = message;
     if (phaseRef.current === "recording" || phaseRef.current === "starting") voice.cancel();
     stopSpeaking();
     setInput((current) => (raw !== undefined && current.trim() !== message ? current : ""));
@@ -515,23 +517,6 @@ export function Ask() {
               </div>
               <h2 className="display">What should I remember?</h2>
 
-              <VoiceInvite
-                supported={voice.supported}
-                enabled={voiceSettings.enabled}
-                phase={voice.phase}
-                level={voice.level}
-                elapsedMs={voice.elapsedMs}
-                status={voiceStatus.data}
-                autoSend={voiceSettings.autoSend}
-                speakReplies={voiceSettings.speakReplies}
-                speechSupported={speech.supported}
-                onToggle={beginVoice}
-                onRetryStatus={() => voiceStatus.reload()}
-                onToggleAutoSend={() => void updateVoiceSettings({ autoSend: !voiceSettings.autoSend })}
-                onToggleSpeak={toggleSpeakReplies}
-                view={voiceView}
-              />
-
               <div className="suggestion-grid">
                 {SUGGESTIONS.map((suggestion) => (
                   <button key={suggestion} type="button" className="suggestion" onClick={() => void send(suggestion)}>
@@ -540,6 +525,25 @@ export function Ask() {
                   </button>
                 ))}
               </div>
+
+              {voice.supported && voiceStatus.data?.available ? (
+                <VoiceInvite
+                  supported={voice.supported}
+                  enabled={voiceSettings.enabled}
+                  phase={voice.phase}
+                  level={voice.level}
+                  elapsedMs={voice.elapsedMs}
+                  status={voiceStatus.data}
+                  autoSend={voiceSettings.autoSend}
+                  speakReplies={voiceSettings.speakReplies}
+                  speechSupported={speech.supported}
+                  onToggle={beginVoice}
+                  onRetryStatus={() => voiceStatus.reload()}
+                  onToggleAutoSend={() => void updateVoiceSettings({ autoSend: !voiceSettings.autoSend })}
+                  onToggleSpeak={toggleSpeakReplies}
+                  view={voiceView}
+                />
+              ) : null}
             </div>
           ) : (
             <div className="messages">
@@ -550,6 +554,7 @@ export function Ask() {
                   speechSupported={speech.supported}
                   speakingTurnId={speakingTurnId}
                   onSpeak={handleSpeakTurn}
+                  onOpenFrame={openFrame}
                 />
               ))}
               {activeTool ? (
@@ -561,7 +566,18 @@ export function Ask() {
               {error ? (
                 <div className="chat-error">
                   {error}
-                  <button type="button" onClick={() => setError(null)}>dismiss</button>
+                  <span className="chat-error-actions">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (lastSentRef.current) void send(lastSentRef.current);
+                      }}
+                      disabled={streaming || !lastSentRef.current}
+                    >
+                      retry
+                    </button>
+                    <button type="button" onClick={() => setError(null)}>dismiss</button>
+                  </span>
                 </div>
               ) : null}
               <div ref={bottomRef} />
@@ -918,11 +934,13 @@ function Message({
   speechSupported,
   speakingTurnId,
   onSpeak,
+  onOpenFrame,
 }: {
   turn: DisplayTurn;
   speechSupported: boolean;
   speakingTurnId: string | null;
   onSpeak: (turnId: string, text: string) => void;
+  onOpenFrame: (id: string) => void;
 }) {
   if (turn.role === "user") {
     return (
@@ -935,6 +953,13 @@ function Message({
   const parts = turn.content.split(/\s*\|\|\|\s*/).filter((part) => part.trim() !== "");
   const visibleTools = turn.tools ?? [];
   const speaking = speakingTurnId === turn.turnId;
+  const evidenceFrameId =
+    visibleTools
+      .map((tool) => {
+        const value = tool.args?.frameId ?? tool.args?.id;
+        return typeof value === "string" && value ? value : null;
+      })
+      .find((value): value is string => Boolean(value)) ?? null;
   return (
     <div className="message message-assistant">
       <div className="assistant-avatar">
@@ -976,7 +1001,15 @@ function Message({
         <div className="assistant-foot">
           <span className="message-time">{clock(turn.createdAt)}</span>
           {turn.model ? <span className="model-tag">{turn.model}</span> : null}
-          {turn.tools?.length ? <span className="evidence-link">{turn.tools.length} {turn.tools.length === 1 ? "tool step" : "tool steps"}</span> : null}
+          {turn.tools?.length ? (
+            evidenceFrameId ? (
+              <button type="button" className="evidence-link" onClick={() => onOpenFrame(evidenceFrameId)}>
+                {turn.tools.length} {turn.tools.length === 1 ? "tool step" : "tool steps"}
+              </button>
+            ) : (
+              <span className="evidence-link">{turn.tools.length} {turn.tools.length === 1 ? "tool step" : "tool steps"}</span>
+            )
+          ) : null}
           {speechSupported && turn.content.trim() && !turn.streaming ? (
             <button
               type="button"

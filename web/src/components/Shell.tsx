@@ -1,4 +1,5 @@
 import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
+import { useState } from "react";
 import {
   Clock3,
   Command,
@@ -6,11 +7,14 @@ import {
   MessageSquareText,
   Moon,
   Network,
+  Pause,
+  Play,
   Search,
   Settings2,
   Sun,
 } from "lucide-react";
 import type { CaptureStatus, SeenBoot } from "@shared/types";
+import { api } from "../lib/api";
 import { useApi, useTheme } from "../lib/hooks";
 import { relative } from "../lib/format";
 import { useUi } from "./UiProvider";
@@ -130,26 +134,63 @@ export function Shell({ boot }: { boot: SeenBoot }) {
             <span>{item.label}</span>
           </NavLink>
         ))}
+        <NavLink
+          to="/settings"
+          className={({ isActive }) => cx("mobile-nav-item", isActive && "is-active")}
+        >
+          <Settings2 size={19} strokeWidth={1.45} />
+          <span>Settings</span>
+        </NavLink>
       </nav>
     </div>
   );
 }
 
 function CapturePill() {
-  const { data } = useApi<CaptureStatus>("/api/capture/status", [], 20000);
+  const { data, reload } = useApi<CaptureStatus>("/api/capture/status", [], 20000);
+  const { toast } = useUi();
+  const [busy, setBusy] = useState(false);
   const status = data;
   const last = status?.lastFrameAt ?? null;
   const now = Math.floor(Date.now() / 1000);
   const live = last != null && now - last < 120;
   const paused = status?.paused ?? false;
   const state = paused ? "paused" : live ? "capturing" : "waiting";
+  const toggle = async () => {
+    setBusy(true);
+    try {
+      await api(paused ? "/api/capture/resume" : "/api/capture/pause", { method: "POST" });
+      toast(paused ? "capture resumed" : "capture paused", "success");
+      reload();
+    } catch (err) {
+      toast(err instanceof Error ? err.message : "could not change capture", "error");
+    } finally {
+      setBusy(false);
+    }
+  };
   return (
-    <NavLink to="/settings" className={cx("capture-pill", `is-${state}`)} title={last ? `last frame ${relative(last)}` : "no frames yet"}>
-      <span className="capture-dot" />
-      <span className="capture-copy">
-        <strong>{state}</strong>
-        <em>{last ? relative(last) : "no frames yet"}</em>
-      </span>
-    </NavLink>
+    <div className={cx("capture-pill", `is-${state}`)}>
+      <NavLink
+        to="/settings#capture"
+        className="capture-pill-link"
+        title={last ? `last frame ${relative(last)}` : "no frames yet"}
+      >
+        <span className="capture-dot" />
+        <span className="capture-copy">
+          <strong>{state}</strong>
+          <em>{last ? relative(last) : "no frames yet"}</em>
+        </span>
+      </NavLink>
+      <button
+        type="button"
+        className="capture-pill-toggle"
+        onClick={() => void toggle()}
+        disabled={busy}
+        aria-label={paused ? "Resume capture" : "Pause capture"}
+        title={paused ? "Resume capture" : "Pause capture"}
+      >
+        {paused ? <Play size={14} strokeWidth={1.6} /> : <Pause size={14} strokeWidth={1.6} />}
+      </button>
+    </div>
   );
 }

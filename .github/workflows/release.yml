@@ -1,0 +1,61 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish release (${{ github.ref_name }})
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Bun 1.3.14
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.14
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Typecheck
+        run: bun run typecheck
+
+      - name: Test
+        run: bun test
+
+      - name: Build release bundles
+        run: bun scripts/package.ts
+
+      - name: Create archives and checksums
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="${GITHUB_REF_NAME}"
+          windows_archive="seen-${tag}-windows-x64.zip"
+          linux_archive="seen-${tag}-linux-x64.tar.gz"
+          checksums="seen-${tag}-checksums.sha256"
+          rm -f "${windows_archive}" "${linux_archive}" "${checksums}"
+          (cd dist/seen-windows-x64 && zip -r "../../${windows_archive}" .)
+          (cd dist/seen-linux-x64 && tar -czf "../../${linux_archive}" .)
+          sha256sum "${windows_archive}" "${linux_archive}" > "${checksums}"
+          ls -lh "${windows_archive}" "${linux_archive}" "${checksums}"
+          cat "${checksums}"
+
+      - name: Create or update GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: Seen ${{ github.ref_name }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            seen-${{ github.ref_name }}-windows-x64.zip
+            seen-${{ github.ref_name }}-linux-x64.tar.gz
+            seen-${{ github.ref_name }}-checksums.sha256

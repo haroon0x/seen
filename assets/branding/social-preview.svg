@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">Seen social preview</title>
+  <desc id="desc">The Seen eye logo mark on the left, the word Seen, and the tagline Your screen, remembered. Locally. The mascot See stands on the right.</desc>
+  <rect width="1280" height="640" fill="#f3eee5"/>
+  <g transform="translate(64 168) scale(0.6)">
+    <path d="M40 256 C120 148 392 148 472 256 C392 364 120 364 40 256 Z" fill="#17130f"/>
+    <path d="M98 256 C162 184 350 184 414 256 C350 328 162 328 98 256 Z" fill="#fbf8f2"/>
+    <circle cx="256" cy="256" r="50" fill="#d3462b"/>
+    <circle cx="256" cy="256" r="23" fill="#17130f"/>
+    <circle cx="267" cy="245" r="7" fill="#fbf8f2"/>
+  </g>
+  <text x="400" y="318" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="112" font-weight="600" letter-spacing="-2" fill="#17130f">Seen</text>
+  <text x="400" y="372" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="400" fill="#3b332b">Your screen, remembered. Locally.</text>
+  <g transform="translate(884 150) scale(0.66)">
+    <path d="M372 172 C408 104 462 88 478 102 C486 152 458 210 402 232 C378 214 364 192 372 172 Z" fill="#5d7358" stroke="#17130f" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M396 206 C424 168 448 140 466 122" fill="none" stroke="#fbf8f2" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="182" cy="452" rx="32" ry="15" fill="#17130f"/>
+    <ellipse cx="330" cy="452" rx="32" ry="15" fill="#17130f"/>
+    <ellipse cx="256" cy="240" rx="168" ry="150" fill="#fbf8f2" stroke="#17130f" stroke-width="16"/>
+    <path d="M116 232 C164 174 348 174 396 232 C348 290 164 290 116 232 Z" fill="#f3eee5" stroke="#17130f" stroke-width="11" stroke-linejoin="round"/>
+    <circle cx="276" cy="232" r="32" fill="#d3462b"/>
+    <circle cx="291" cy="232" r="14" fill="#17130f"/>
+    <circle cx="297" cy="226" r="4" fill="#fbf8f2"/>
+    <ellipse cx="158" cy="298" rx="17" ry="9" fill="#d3462b" opacity="0.38"/>
+    <ellipse cx="354" cy="298" rx="17" ry="9" fill="#d3462b" opacity="0.38"/>
+    <path d="M236 306 Q256 322 276 306" fill="none" stroke="#17130f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M142 338 L176 388" fill="none" stroke="#17130f" stroke-width="16" stroke-linecap="round"/>
+    <path d="M370 338 L336 388" fill="none" stroke="#17130f" stroke-width="16" stroke-linecap="round"/>
+    <g transform="rotate(-6 256 388)">
+      <rect x="166" y="328" width="180" height="118" rx="18" fill="#f3eee5" stroke="#17130f" stroke-width="13"/>
+      <circle cx="322" cy="352" r="7" fill="#d3462b"/>
+      <rect x="190" y="356" width="108" height="13" rx="6.5" fill="#17130f"/>
+      <rect x="190" y="384" width="76" height="13" rx="6.5" fill="#5d7358"/>
+    </g>
+    <circle cx="172" cy="390" r="20" fill="#fbf8f2" stroke="#17130f" stroke-width="11"/>
+    <circle cx="340" cy="390" r="20" fill="#fbf8f2" stroke="#17130f" stroke-width="11"/>
+  </g>
+</svg>

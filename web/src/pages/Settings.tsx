@@ -93,7 +93,13 @@ export function Settings() {
           {tab === "model" ? (
             <ModelPanel settings={settings.data} onSaved={settings.reload} onToast={toast} />
           ) : tab === "capture" ? (
-            <CapturePanel settings={settings.data} capture={capture.data} onSaved={settings.reload} onToast={toast} />
+            <CapturePanel
+              settings={settings.data}
+              capture={capture.data}
+              onSaved={settings.reload}
+              onCaptureReload={capture.reload}
+              onToast={toast}
+            />
           ) : tab === "privacy" ? (
             <PrivacyPanel stats={stats.data} onToast={toast} />
           ) : tab === "mcp" ? (
@@ -143,6 +149,7 @@ function ModelPanel({
   const [testing, setTesting] = useState(false);
   const [testResult, setTestResult] = useState<{ ok: boolean; model?: string; ms?: number; error?: string } | null>(null);
   const [showKey, setShowKey] = useState(false);
+  const [selectedPreset, setSelectedPreset] = useState("off");
 
   useEffect(() => {
     if (!settings) return;
@@ -155,10 +162,23 @@ function ModelPanel({
       embeddingModel: settings.llm.embeddingModel,
       temperature: settings.llm.temperature,
     });
+    setSelectedPreset(settings.llm.provider);
   }, [settings]);
 
+  useEffect(() => {
+    setTestResult(null);
+  }, [form]);
+
+  const dirty = settings
+    ? form.provider !== settings.llm.provider ||
+      form.baseUrl !== settings.llm.baseUrl ||
+      form.chatModel !== settings.llm.chatModel ||
+      form.backgroundModel !== settings.llm.backgroundModel ||
+      form.embeddingModel !== settings.llm.embeddingModel
+    : false;
+
   const changeProvider = (provider: string) => {
-    const defaults: Record<string, { baseUrl: string; chatModel: string; backgroundModel: string }> = {
+    const defaults: Record<string, { baseUrl: string; chatModel: string; backgroundModel: string; embeddingModel?: string }> = {
       openai: { baseUrl: "https://api.openai.com/v1", chatModel: "gpt-4.1", backgroundModel: "gpt-4.1-mini" },
       anthropic: { baseUrl: "https://api.anthropic.com/v1", chatModel: "claude-sonnet-4-5", backgroundModel: "claude-haiku-4-5" },
       "opencode-go": { baseUrl: "https://opencode.ai/inference/go/openai/v1", chatModel: "deepseek-v4.1-flash", backgroundModel: "deepseek-v4.1-flash" },
@@ -166,7 +186,14 @@ function ModelPanel({
       ollama: { baseUrl: "http://localhost:11434/v1", chatModel: "llama3.2", backgroundModel: "llama3.2" },
       off: { baseUrl: settings?.llm.baseUrl ?? "", chatModel: settings?.llm.chatModel ?? "", backgroundModel: settings?.llm.backgroundModel ?? "" },
     };
-    setForm((current) => ({ ...current, provider: provider === "ollama" ? "openai" : provider, ...defaults[provider] }));
+    const preset = defaults[provider];
+    setSelectedPreset(provider);
+    setForm((current) => ({
+      ...current,
+      provider: provider === "ollama" ? "openai" : provider,
+      ...preset,
+      embeddingModel: preset?.embeddingModel ?? "",
+    }));
   };
 
   const save = async () => {
@@ -225,7 +252,7 @@ function ModelPanel({
         />
         <div className="form-grid">
           <Field label="provider" hint={form.provider === "off" ? "Local recall only." : undefined}>
-            <select value={form.provider} onChange={(event) => changeProvider(event.target.value)}>
+            <select value={selectedPreset} onChange={(event) => changeProvider(event.target.value)}>
               <option value="off">off · local recall only</option>
               <option value="opencode-go">OpenCode Go · subscription</option>
               <option value="openai">OpenAI-compatible</option>
@@ -264,13 +291,19 @@ function ModelPanel({
             <input type="range" min="0" max="1.4" step="0.1" value={form.temperature} onChange={(event) => setForm({ ...form, temperature: Number(event.target.value) })} />
           </Field>
         </div>
+        {form.provider !== "off" && form.provider !== "mock" && selectedPreset !== "ollama" ? (
+          <p className="settings-note">
+            Seen sends your question and retrieved moments to this provider. Local recall and Ollama stay on this machine.
+          </p>
+        ) : null}
         <div className="settings-actions">
           <Button variant="primary" onClick={save} loading={saving}>
             save model
           </Button>
-          <Button variant="outline" onClick={test} loading={testing} disabled={form.provider === "off"}>
+          <Button variant="outline" onClick={test} loading={testing} disabled={form.provider === "off" || dirty}>
             test connection
           </Button>
+          {dirty ? <span className="muted small">Save first. Test checks the saved model.</span> : null}
           {testResult ? (
             <span className={cx("test-result", testResult.ok ? "is-ok" : "is-fail")}>
               {testResult.ok ? `${testResult.model} · ${testResult.ms}ms` : testResult.error}
@@ -310,11 +343,13 @@ function CapturePanel({
   settings,
   capture,
   onSaved,
+  onCaptureReload,
   onToast,
 }: {
   settings: PublicSettings | null;
   capture: CaptureStatus | null;
   onSaved: () => void;
+  onCaptureReload: () => void;
   onToast: (message: string, tone?: "neutral" | "success" | "error") => void;
 }) {
   const [intervalMs, setIntervalMs] = useState(8000);
@@ -361,7 +396,8 @@ function CapturePanel({
     try {
       await api(paused ? "/api/capture/pause" : "/api/capture/resume", { method: "POST" });
       onToast(paused ? "capture paused" : "capture resumed", "success");
-      window.location.reload();
+      onCaptureReload();
+      onSaved();
     } catch (err) {
       onToast(err instanceof Error ? err.message : "could not change capture", "error");
     }

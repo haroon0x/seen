@@ -31,6 +31,7 @@ export function Today() {
   const { openFrame, toast } = useUi();
   const [question, setQuestion] = useState("");
   const [writing, setWriting] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   if (loading && !data) return <TodaySkeleton />;
   if (error && !data) {
@@ -79,6 +80,16 @@ export function Today() {
     }
   };
 
+  const copyCommand = async () => {
+    try {
+      await navigator.clipboard.writeText("seen capture");
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      toast("could not copy", "error");
+    }
+  };
+
   const bars = data.timeline.map((hour) => hour.seconds);
   const barLabels = data.timeline.map((hour) => `${hourLabel(hour.hour)} · ${duration(hour.seconds)}`);
   const live = data.capture.lastFrameAt != null && data.now - data.capture.lastFrameAt < 120;
@@ -111,7 +122,13 @@ export function Today() {
                 {data.current.windowTitle ? <> · {truncate(data.current.windowTitle, 68)}</> : null}
               </>
             ) : (
-              "Nothing captured yet. Start the capture agent."
+              <>
+                Nothing captured yet.{" "}
+                <Link to="/settings#capture" className="text-link">
+                  Start the capture agent
+                </Link>
+                .
+              </>
             )}
           </p>
         </div>
@@ -129,6 +146,43 @@ export function Today() {
           </button>
         </form>
       </section>
+
+      {data.stats.frames === 0 ? (
+        <Bezel coreClassName="first-run-card">
+          <span className="eyebrow">first run</span>
+          <h2 className="first-run-title">Set up Seen in three steps</h2>
+          <ol className="first-run-steps">
+            <li>
+              <strong>Start the capture agent.</strong>
+              <div className="command-box first-run-command">
+                <code>seen capture</code>
+                <button type="button" onClick={() => void copyCommand()}>
+                  {copied ? "Copied" : "Copy"}
+                </button>
+              </div>
+              <p className="muted small">
+                On Windows, start the Windows agent instead (<code>agent/windows/install.ps1</code>).{" "}
+                <Link to="/settings#capture" className="text-link">
+                  Capture settings
+                </Link>
+              </p>
+            </li>
+            <li>
+              <strong>Optional: connect a model.</strong>{" "}
+              <span className="muted small">
+                Local recall works without one. Add a model when you want reasoning over your moments.{" "}
+              </span>
+              <Link to="/settings#model" className="text-link">
+                model settings
+              </Link>
+            </li>
+            <li>
+              <strong>Ask your first question</strong>{" "}
+              <span className="muted small">after the first frame lands. Come back here and ask what you were doing.</span>
+            </li>
+          </ol>
+        </Bezel>
+      ) : null}
 
       <div className="bento">
         <Bezel className="bento-focus" coreClassName="focus-card">

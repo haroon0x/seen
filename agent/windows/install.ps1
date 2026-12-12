@@ -183,7 +183,7 @@ if (-not $Token -and $null -ne $existing -and $existing.PSObject.Properties['tok
     $Token = ([string]$existing.token).Trim()
 }
 if (-not $Token) {
-    [Console]::Error.WriteLine('seen install: -Token is required (find it with: cat ~/.seen/api-token in WSL)')
+    [Console]::Error.WriteLine('seen install: -Token is required (on Windows: Get-Content "$env:USERPROFILE\.seen\api-token"; in WSL: cat ~/.seen/api-token)')
     exit 2
 }
 if ($Token -match '\s') {

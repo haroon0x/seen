@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="15" fill="#f3eee5"/>
-  <path d="M11 38.5c7.5-12.5 21.3-17.6 32.1-12.2 5.2 2.6 8.4 7.6 7.6 12.7-.8 5.3-5.1 9.7-11.5 11.4-9.1 2.5-20.4-1.4-28.2-11.9Z" fill="#d3462b"/>
-  <path d="M43.8 26.9c4.1-3.6 7.6-4.5 10.7-4.1-.7 3.5-3.7 7.2-8.4 9.7l-2.3-5.6Z" fill="#d3462b" opacity=".72"/>
-  <circle cx="34.4" cy="32.2" r="2.35" fill="#f3eee5"/>
-  <path d="M17.6 19.4c4.9.2 9.2 1.9 13.1 5.1" stroke="#d3462b" stroke-width="2.2" stroke-linecap="round" opacity=".55" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Seen logo mark</title>
+  <desc id="desc">A geometric eye in ink outline shape with a warm paper inner eye, a vermilion iris and an ink pupil. Bold fills keep the mark readable at small sizes.</desc>
+  <path d="M40 256 C120 148 392 148 472 256 C392 364 120 364 40 256 Z" fill="#17130f"/>
+  <path d="M98 256 C162 184 350 184 414 256 C350 328 162 328 98 256 Z" fill="#fbf8f2"/>
+  <circle cx="256" cy="256" r="50" fill="#d3462b"/>
+  <circle cx="256" cy="256" r="23" fill="#17130f"/>
+  <circle cx="267" cy="245" r="7" fill="#fbf8f2"/>
 </svg>

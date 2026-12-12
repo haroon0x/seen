@@ -46,7 +46,7 @@ Treat the first real run as the test.
 ## Run
 
 ```
-cd /home/asus/dev/seen/tools/linux-spike
+cd tools/linux-spike
 python3 spike_capture.py
 ```
 

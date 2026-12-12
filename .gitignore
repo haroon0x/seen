@@ -30,3 +30,11 @@ agent-workspace/
 assist-extension/
 # Packaging output from scripts/package.ts (compiled binaries and bundles).
 dist/
+
+# Capture agent token, demo seed output, exports and raw journals stay local.
+agent.json
+demo-home/
+seen-export-*.jsonl
+*.jsonl
+!eval/**/*.jsonl
+node_modules

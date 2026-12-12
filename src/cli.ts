@@ -268,7 +268,19 @@ async function cmdCapture(args: ParsedArgs): Promise<void> {
   const port = effectivePort() ?? config.port;
   const token = readToken();
   const isWindows = process.platform === "win32";
-  const powershell = isWindows ? "powershell.exe" : "powershell.exe";
+  const wslPowershell = "/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe";
+  let powershell: string;
+  if (isWindows) {
+    powershell = "powershell.exe";
+  } else if (existsSync(wslPowershell)) {
+    powershell = wslPowershell;
+  } else {
+    console.error(
+      "seen capture: the capture agent is Windows only today. On Linux, run the daemon and post frames to POST /api/ingest. See tools/linux-spike for the upcoming Linux agent.",
+    );
+    process.exitCode = 1;
+    return;
+  }
   const script = windowsScriptPath("capture.ps1");
   const command = [
     "-NoProfile",
@@ -352,10 +364,21 @@ function cmdDoctor(): void {
   closeDb(db);
   checks.push(["config", existsSync(configPath()), configPath()]);
   checks.push(["token", existsSync(tokenPath()), tokenPath()]);
-  checks.push(["web build", existsSync(join(webDistDir(), "index.html")), "run bun run build"]);
+  const webBuilt = existsSync(join(webDistDir(), "index.html"));
+  checks.push(["web build", webBuilt, webBuilt ? join(webDistDir(), "index.html") : "missing, run bun run build first"]);
   checks.push(["database", existsSync(dbPath()), `${stats.frames} frames`]);
   checks.push(["model", isLlmConfigured(config), config.llm.provider === "off" ? "not configured (optional)" : config.llm.chatModel]);
-  checks.push(["capture agent", existsSync(join(windowsAgentDir(), "capture.ps1")), "agent/windows/capture.ps1"]);
+  const captureScript = join(windowsAgentDir(), "capture.ps1");
+  const captureRunnable =
+    process.platform === "win32" ||
+    existsSync("/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe");
+  checks.push([
+    "capture agent",
+    existsSync(captureScript) && captureRunnable,
+    existsSync(captureScript) && !captureRunnable
+      ? "Windows only today, Linux agent in progress"
+      : captureScript,
+  ]);
   const port = effectivePort();
   checks.push(["last port", port !== null, port ? String(port) : "not started"]);
   for (const [name, ok, detail] of checks) {

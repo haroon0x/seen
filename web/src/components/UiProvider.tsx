@@ -126,6 +126,9 @@ export function BootError({ error }: { error: Error }) {
       <p className="splash-hint">
         Start it with <code>bun run start</code> in <code>seen/</code>, then reload.
       </p>
+      <button type="button" className="btn btn-outline btn-sm" onClick={() => window.location.reload()}>
+        Reload
+      </button>
     </div>
   );
 }

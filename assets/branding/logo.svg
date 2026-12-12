@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Seen logo mark</title>
+  <desc id="desc">A geometric eye in ink outline shape with a warm paper inner eye, a vermilion iris and an ink pupil. Bold fills keep the mark readable at small sizes.</desc>
+  <path d="M40 256 C120 148 392 148 472 256 C392 364 120 364 40 256 Z" fill="#17130f"/>
+  <path d="M98 256 C162 184 350 184 414 256 C350 328 162 328 98 256 Z" fill="#fbf8f2"/>
+  <circle cx="256" cy="256" r="50" fill="#d3462b"/>
+  <circle cx="256" cy="256" r="23" fill="#17130f"/>
+  <circle cx="267" cy="245" r="7" fill="#fbf8f2"/>
+</svg>

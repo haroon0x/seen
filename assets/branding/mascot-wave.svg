@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">See waving with a delivered report card</title>
+  <desc id="desc">See raises a tiny sage wing in a wave and looks up toward it. Both hands hold a delivered report card with two text lines and a vermilion seal with a paper check.</desc>
+  <path d="M368 178 C390 96 438 48 474 52 C488 96 466 164 414 200 C394 202 376 194 368 178 Z" fill="#5d7358" stroke="#17130f" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M398 178 C424 132 446 96 462 72" fill="none" stroke="#fbf8f2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M458 38 L474 22" fill="none" stroke="#17130f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M480 60 L498 52" fill="none" stroke="#17130f" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="182" cy="452" rx="32" ry="15" fill="#17130f"/>
+  <ellipse cx="330" cy="452" rx="32" ry="15" fill="#17130f"/>
+  <ellipse cx="256" cy="240" rx="168" ry="150" fill="#fbf8f2" stroke="#17130f" stroke-width="16"/>
+  <path d="M116 232 C164 174 348 174 396 232 C348 290 164 290 116 232 Z" fill="#f3eee5" stroke="#17130f" stroke-width="11" stroke-linejoin="round"/>
+  <circle cx="284" cy="226" r="32" fill="#d3462b"/>
+  <circle cx="298" cy="219" r="14" fill="#17130f"/>
+  <circle cx="304" cy="214" r="4" fill="#fbf8f2"/>
+  <ellipse cx="158" cy="298" rx="17" ry="9" fill="#d3462b" opacity="0.38"/>
+  <ellipse cx="354" cy="298" rx="17" ry="9" fill="#d3462b" opacity="0.38"/>
+  <path d="M232 304 Q256 326 280 304" fill="none" stroke="#17130f" stroke-width="10" stroke-linecap="round"/>
+  <g transform="rotate(7 185 384)">
+    <rect x="92" y="322" width="186" height="124" rx="18" fill="#f3eee5" stroke="#17130f" stroke-width="13"/>
+    <rect x="118" y="348" width="96" height="13" rx="6.5" fill="#17130f"/>
+    <rect x="118" y="374" width="120" height="13" rx="6.5" fill="#5d7358"/>
+    <circle cx="238" cy="404" r="20" fill="#d3462b"/>
+    <path d="M228 404 L236 412 L250 396" fill="none" stroke="#fbf8f2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="98" cy="388" r="20" fill="#fbf8f2" stroke="#17130f" stroke-width="11"/>
+  <circle cx="272" cy="388" r="20" fill="#fbf8f2" stroke="#17130f" stroke-width="11"/>
+</svg>
