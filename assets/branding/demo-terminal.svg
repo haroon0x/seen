@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">Seen terminal demo</title>
+  <desc id="desc">Terminal session showing Seen seeding demo data, status, search, ask fallback, and doctor output.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#201a15"/>
+      <stop offset="0.45" stop-color="#17130f"/>
+      <stop offset="1" stop-color="#120f0c"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d3462b" stop-opacity="0.14"/>
+      <stop offset="0.55" stop-color="#d3462b" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#d3462b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="998" height="618" rx="24"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 20px; white-space: pre; }
+    .window-title { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; letter-spacing: 2px; fill: #b7ab98; }
+    .prompt { fill: #d3462b; font-weight: 700; }
+    .cmd { fill: #fbf8f2; }
+    .out { fill: #c9bda6; }
+    .heading { fill: #fbf8f2; font-weight: 600; }
+    .warn { fill: #d9ab5e; }
+    .ok { fill: #9db894; }
+  </style>
+  <rect x="1" y="1" width="998" height="618" rx="24" fill="url(#bgGrad)" stroke="#fbf8f2" stroke-opacity="0.12" stroke-width="1"/>
+  <g clip-path="url(#cardClip)">
+    <ellipse cx="905" cy="28" rx="360" ry="190" fill="url(#glowGrad)"/>
+    <line x1="32" y1="66" x2="968" y2="66" stroke="#fbf8f2" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="44" cy="37" r="7" fill="#d3462b"/>
+    <circle cx="72" cy="37" r="7" fill="#b28642"/>
+    <circle cx="100" cy="37" r="7" fill="#5d7358"/>
+    <text class="window-title" x="500" y="42" text-anchor="middle">seen terminal demo</text>
+    <text class="mono" x="52" y="126" xml:space="preserve"><tspan class="prompt">$</tspan><tspan class="cmd" x="82">bun scripts/seed-demo.ts --home demo-home</tspan></text>
+    <text class="mono out" x="82" y="160" xml:space="preserve">Frames: 14 inserted, 0 updated, 0 ignored, 1 redactions ...</text>
+    <text class="mono" x="52" y="194" xml:space="preserve"><tspan class="prompt">$</tspan><tspan class="cmd" x="82">seen status</tspan></text>
+    <text class="mono out" x="82" y="228" xml:space="preserve">daemon:   not running on 127.0.0.1:47285</text>
+    <text class="mono out" x="82" y="262" xml:space="preserve">frames: 14 (9 today)</text>
+    <text class="mono" x="52" y="296" xml:space="preserve"><tspan class="prompt">$</tspan><tspan class="cmd" x="82">seen search Harborlight</tspan></text>
+    <text class="mono heading" x="82" y="330" xml:space="preserve">Dec 12, 10:31 AM  Slack  #harborlight-standup - Slack</text>
+    <text class="mono out" x="82" y="364" xml:space="preserve">  ...the Harborlight beta freeze stays on Thursday. Felix Rowe: ...</text>
+    <text class="mono" x="52" y="398" xml:space="preserve"><tspan class="prompt">$</tspan><tspan class="cmd" x="82">seen ask &quot;What was the Slack chart bug?&quot;</tspan></text>
+    <text class="mono out" x="82" y="432" xml:space="preserve">no model is configured, so this is retrieval, not an answer.</text>
+    <text class="mono out" x="82" y="466" xml:space="preserve">- Slack, Dec 11, 10:05 AM: ...still moving across the chart.</text>
+    <text class="mono" x="52" y="500" xml:space="preserve"><tspan class="prompt">$</tspan><tspan class="cmd" x="82">seen doctor</tspan></text>
+    <text class="mono" x="82" y="534" xml:space="preserve"><tspan class="ok">ok</tspan><tspan class="out">    database       15 frames</tspan></text>
+    <text class="mono" x="82" y="568" xml:space="preserve"><tspan class="warn">warn</tspan><tspan class="out">  model          </tspan><tspan class="warn">not configured (optional)</tspan></text>
+  </g>
+</svg>

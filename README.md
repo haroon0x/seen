@@ -1,45 +1,54 @@
 <p align="center">
-  <img src="assets/branding/logo.svg" alt="Seen logo" width="88">
+  <img src="assets/branding/hero-banner.png" alt="See, the Seen mascot" width="880">
 </p>
 
 <h1 align="center">Seen</h1>
 
 <p align="center">Your screen, remembered. Locally.</p>
 
-<p align="center">
-  <img src="assets/branding/mascot.png" alt="See, the Seen mascot" width="96" style="background:#f3eee5;border-radius:24px;padding:6px">
-</p>
+**Seen is a screen memory for your desktop.** It saves window text locally,
+with no screenshots, and you bring your own model key if you want written
+answers.
+
+Seen is open source and inspired by Goldfish, written from scratch.
 
 <p align="center">
   <a href="https://github.com/haroon0x/seen/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/haroon0x/seen/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-d3462b.svg?labelColor=17130f"></a>
+  <a href="https://github.com/haroon0x/seen/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/haroon0x/seen"></a>
 </p>
-
-Seen is a screen memory that quietly saves the text from your foreground
-window, with no screenshots. It all stays in one SQLite file on your
-machine, and you bring your own model key if you want written answers.
-
-It's an open source screen memory inspired by Goldfish, written from
-scratch.
 
 ## Install
 
 ### Windows
 
-Download the latest build from the
-[Releases page](https://github.com/haroon0x/seen/releases).
+In PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/haroon0x/seen/main/scripts/install.ps1 | iex
+```
+
+Or download the zip from the [Releases page](https://github.com/haroon0x/seen/releases).
+
 Capture works on Windows today. Start the daemon first so the token file
-exists, then see [agent/windows/README.md](agent/windows/README.md) for
-the capture agent setup.
+exists, then follow the capture agent setup in
+[agent/windows/README.md](agent/windows/README.md).
+
+The build is not signed, so Windows SmartScreen may warn the first time
+you run it.
 
 ### Linux
 
-Linux today is daemon and web UI only, capture is Windows only. A Linux
-capture agent is not built yet (a spike lives in
-`tools/linux-spike`), so run from source for now. Other tools can still
-post text frames to the daemon at `POST /api/ingest`.
+```bash
+curl -fsSL https://raw.githubusercontent.com/haroon0x/seen/main/scripts/install.sh | bash
+```
 
-### From source
+Linux today is daemon and web UI only. A Linux capture agent is not built
+yet, and a spike lives in `tools/linux-spike`. Other tools can still post
+text frames to the daemon at `POST /api/ingest`.
+
+<details>
+<summary>From source</summary>
 
 You need [Bun](https://bun.sh) 1.3.14, the version CI uses. Then run:
 
@@ -49,29 +58,33 @@ bun run build
 bun run start
 ```
 
-Open http://localhost:7333 when it starts. If you want the `seen` command
-on your PATH, run `bun link` once. Otherwise use `bun src/cli.ts` in place
-of `seen`. First start creates `~/.seen/` with the database, the config,
-and the API token.
+Open http://localhost:7333 when it starts. Run `bun link` once if you want
+the `seen` command on your PATH, or use `bun src/cli.ts` in place of
+`seen`. First start creates `~/.seen/` with the database, the config, and
+the API token.
+
+</details>
 
 ## What it does
 
-- It captures window text as it changes, with no screenshots. It reads
-  the app, the window title, and the readable text in the window.
-- Frames are stored in a local SQLite file at `~/.seen/seen.db`.
-- It builds a timeline and a wiki of the people and projects it notices,
-  with rows that cite the frame ids behind them.
-- You can ask questions and get answers that point back to the frames
-  behind them. You can open those frames and check the text yourself.
-- Coding agents can read the same memory over MCP (Model Context Protocol).
+- **Capture:** It saves the text from the foreground window as it changes,
+  with no screenshots. It reads the app, the window title, and the readable
+  text in the window. Frames are stored in a local SQLite file at
+  `~/.seen/seen.db`.
+- **Remember:** It builds a timeline and a wiki of the people and projects
+  it notices, with rows that cite the frame ids behind them.
+- **Ask:** You can ask questions and get answers that point back to the
+  frames behind them, so you can open those frames and check the text
+  yourself. Search and local recall also run without a model.
+- **Agents:** Coding agents can read the same memory over MCP (Model
+  Context Protocol). The MCP tools are read-only.
 
-Once it's capturing, the terminal commands are short:
+<p align="center">
+  <img src="assets/branding/demo-terminal.svg" alt="Seen terminal demo: seeding demo frames, then status, search, ask, and doctor output" width="760">
+</p>
 
-```bash
-seen search screen
-seen ask what was I working on
-seen doctor
-```
+Real terminal output from seeded fictional data. Full recording:
+[demo/demo.cast](demo/demo.cast).
 
 ## Privacy
 
@@ -84,9 +97,10 @@ seen doctor
 
 ## Add a model
 
-- Open Settings, pick a preset (OpenAI-compatible, Anthropic, or OpenCode
-  Go), and add your own key. It's saved in `~/.seen/config.json`. Remote
-  URLs need `https://`, except loopback ones like a local Ollama.
+- Open Settings, pick a preset (OpenAI-compatible, Anthropic, OpenCode Go,
+  or Ollama local), and add your own key. It is saved in
+  `~/.seen/config.json`. Remote URLs need `https://`, except loopback ones
+  like a local Ollama.
 - There are two model slots: a chat model for Ask, and a background model
   for the timeline and wiki.
 - Without a model it still works in a reduced form: search and local
@@ -95,8 +109,8 @@ seen doctor
 
 ## Connect an agent
 
-Agents can read your memory over MCP. Run `seen mcp` and point your
-client at it. It's read-only, and it doesn't need the daemon running.
+Agents can read your memory over MCP. Run `seen mcp` and point your client
+at it. It is read-only, and it does not need the daemon running.
 
 ## Limits
 
@@ -106,9 +120,17 @@ client at it. It's read-only, and it doesn't need the daemon running.
 - No screenshots are stored. Frames hold text only.
 - Running from source needs Bun.
 
-## Development
+## Community
 
-From a clean checkout:
+- [Contributing](CONTRIBUTING.md) covers setup and checks for your change.
+- [Security](SECURITY.md) explains how to report a problem. Please do not
+  post exploit details in public.
+- New to the codebase? Start with
+  [good first issues](https://github.com/haroon0x/seen/labels/good%20first%20issue).
+- Use [Issues](https://github.com/haroon0x/seen/issues) for bugs and
+  questions.
+
+## Development
 
 ```bash
 bun install
