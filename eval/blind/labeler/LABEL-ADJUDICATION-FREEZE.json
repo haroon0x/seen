@@ -1,0 +1,17 @@
+{
+  "protocol": "blind-adversarial-v1",
+  "adjudicationTask": "task-7",
+  "frozenAt": "2026-11-27T12:10:27Z",
+  "originalLabels": "eval/blind/labeler/LABEL-TEMPLATE.csv",
+  "originalSha256": "a00617e628c218f7fe157f49243ebcb958054e3781de0a98c3c195cfddeaf826",
+  "adjudication": "eval/blind/adjudication/LABEL-TEMPLATE.csv",
+  "adjudicationSha256": "33a3a94da86cdea650b5b007cce98bf3857e47f4f002206d4d9076ecc02e56f0",
+  "overlay": "eval/blind/labeler/LABEL-TEMPLATE-ADJUDICATED.csv",
+  "overlaySha256": "832af6e1fe93aebbdcb1edfd711ce90cc4d43f695c93dfe8fc4e55a75d8659d6",
+  "replacedPairs": 21,
+  "counts": {
+    "DIFFERENT_MOMENT": 113,
+    "SAME_MOMENT": 209
+  },
+  "rationale": "Raw UIA provenance: changed lines in the disputed family are Window, Pane, Document name/value and TabItem chrome, not page body. Original labels preserved; overlay only replaces the 21 adjudicated pair ids."
+}

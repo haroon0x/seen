@@ -1,0 +1,322 @@
+{"pairId": "p0001", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0002", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a -> /b"}
+{"pairId": "p0003", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0004", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0005", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0006", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 5-6 added"}
+{"pairId": "p0007", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0008", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 8->15 (volatile)"}
+{"pairId": "p0009", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0010", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed -> draft ready"}
+{"pairId": "p0011", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Chrome -> Status - Brave"}
+{"pairId": "p0012", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0013", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0014", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0015", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 10->13"}
+{"pairId": "p0016", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 10->17"}
+{"pairId": "p0017", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0018", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0019", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay 9000 -> 8000"}
+{"pairId": "p0020", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 6->13"}
+{"pairId": "p0021", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0022", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0023", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Brave -> Chrome"}
+{"pairId": "p0024", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1200 -> 1300 USD"}
+{"pairId": "p0025", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0026", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed -> ready"}
+{"pairId": "p0027", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0028", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0029", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer line Elapsed appears; other lines shift"}
+{"pairId": "p0030", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0031", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0032", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer line Elapsed appears; other lines shift"}
+{"pairId": "p0033", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout + focus change only"}
+{"pairId": "p0034", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0035", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1300 -> 1200 USD"}
+{"pairId": "p0036", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 8->17"}
+{"pairId": "p0037", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 3-7 added"}
+{"pairId": "p0038", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b (+memory readout)"}
+{"pairId": "p0039", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1300->1200"}
+{"pairId": "p0040", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0041", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 7-9 added"}
+{"pairId": "p0042", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0043", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0044", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0045", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0046", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1300->1200"}
+{"pairId": "p0047", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0048", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed 9s->4s"}
+{"pairId": "p0049", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0050", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body note 4 added"}
+{"pairId": "p0051", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0052", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0053", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1200->1300"}
+{"pairId": "p0054", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0055", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0056", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0057", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer line Elapsed appears; other lines shift"}
+{"pairId": "p0058", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0059", "label": "UNCERTAIN", "confidence": 3, "reason": "diff truncated 6/20; visible title-chrome churn only; title-like body header line hidden"}
+{"pairId": "p0060", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0061", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer line Elapsed appears; other lines shift"}
+{"pairId": "p0062", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0063", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0064", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0065", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0066", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0067", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0068", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 3->15"}
+{"pairId": "p0069", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 5-9 added"}
+{"pairId": "p0070", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0071", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0072", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 8->13"}
+{"pairId": "p0073", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0074", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0075", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0076", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed (title/mem chrome also changed)"}
+{"pairId": "p0077", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0078", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0079", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0080", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0081", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line disappeared; other lines shift"}
+{"pairId": "p0082", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0083", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0084", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1300->1200"}
+{"pairId": "p0085", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0086", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed->ready"}
+{"pairId": "p0087", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0088", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft ready->reviewed"}
+{"pairId": "p0089", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0090", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0091", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 15->17"}
+{"pairId": "p0092", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0093", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0094", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0095", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0096", "label": "UNCERTAIN", "confidence": 3, "reason": "diff truncated 6/20; visible title-chrome churn only; body rev line hidden"}
+{"pairId": "p0097", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0098", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0099", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0100", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0101", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0102", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0103", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed 9s->4s"}
+{"pairId": "p0104", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 3->6"}
+{"pairId": "p0105", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Chrome->Brave"}
+{"pairId": "p0106", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b"}
+{"pairId": "p0107", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0108", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed (title/mem chrome distract)"}
+{"pairId": "p0109", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0110", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0111", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Chrome->Brave"}
+{"pairId": "p0112", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0113", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0114", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1200->1300"}
+{"pairId": "p0115", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0116", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0117", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 5-8 added"}
+{"pairId": "p0118", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0119", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0120", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0121", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0122", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1200->1300"}
+{"pairId": "p0123", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b (+memory readout)"}
+{"pairId": "p0124", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 5-7 added"}
+{"pairId": "p0125", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 4-9 added"}
+{"pairId": "p0126", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line appeared; other lines shift"}
+{"pairId": "p0127", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0128", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0129", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0130", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0131", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0132", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 13->15"}
+{"pairId": "p0133", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0134", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0135", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0136", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0137", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0138", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0139", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0140", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 3-4 added"}
+{"pairId": "p0141", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1300->1200"}
+{"pairId": "p0142", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "budget 1300->1200"}
+{"pairId": "p0143", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0144", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0145", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0146", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0147", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0148", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0149", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0150", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0151", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0152", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 6->15"}
+{"pairId": "p0153", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0154", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0155", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 3-8 added (diff truncated but visible change decisive)"}
+{"pairId": "p0156", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0157", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0158", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft ready->reviewed"}
+{"pairId": "p0159", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 10->15"}
+{"pairId": "p0160", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0161", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 4-7 added"}
+{"pairId": "p0162", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0163", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0164", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0165", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0166", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0167", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0168", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0169", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0170", "label": "UNCERTAIN", "confidence": 3, "reason": "diff truncated 6/20; visible title-chrome churn only; body rev line hidden; length delta hints at unseen +2 change"}
+{"pairId": "p0171", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0172", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0173", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b"}
+{"pairId": "p0174", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft ready->reviewed"}
+{"pairId": "p0175", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay 8000->9000"}
+{"pairId": "p0176", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 7-8 added"}
+{"pairId": "p0177", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0178", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0179", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 13->17"}
+{"pairId": "p0180", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0181", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 3->13"}
+{"pairId": "p0182", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 3-6 added"}
+{"pairId": "p0183", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0184", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0185", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0186", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 3->8"}
+{"pairId": "p0187", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0188", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0189", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0190", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0191", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0192", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b (+memory readout)"}
+{"pairId": "p0193", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0194", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0195", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0196", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0197", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0198", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0199", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0200", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0201", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0202", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0203", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0204", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0205", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line appeared"}
+{"pairId": "p0206", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed 9s->4s"}
+{"pairId": "p0207", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed->ready"}
+{"pairId": "p0208", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0209", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft ready->reviewed"}
+{"pairId": "p0210", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Chrome->Brave"}
+{"pairId": "p0211", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0212", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0213", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0214", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0215", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed->ready"}
+{"pairId": "p0216", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0217", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0218", "label": "UNCERTAIN", "confidence": 3, "reason": "diff truncated 6/20; visible title-chrome churn only; body rev line hidden"}
+{"pairId": "p0219", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay 8000->9000"}
+{"pairId": "p0220", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0221", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0222", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 3-8 added (truncated but visible change decisive)"}
+{"pairId": "p0223", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0224", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /b->/a (+memory readout)"}
+{"pairId": "p0225", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0226", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Chrome->Brave"}
+{"pairId": "p0227", "label": "UNCERTAIN", "confidence": 3, "reason": "diff truncated 6/20; visible title-chrome churn only; body rev line hidden; length delta hints at unseen +2 change"}
+{"pairId": "p0228", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0229", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0230", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 4-6 added"}
+{"pairId": "p0231", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0232", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0233", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0234", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0235", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Brave->Chrome"}
+{"pairId": "p0236", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0237", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0238", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0239", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0240", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0241", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0242", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b (+memory readout)"}
+{"pairId": "p0243", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0244", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0245", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0246", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 3->17"}
+{"pairId": "p0247", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0248", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0249", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0250", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed->ready"}
+{"pairId": "p0251", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 6->17"}
+{"pairId": "p0252", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0253", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 6->8"}
+{"pairId": "p0254", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed->ready"}
+{"pairId": "p0255", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body note 9 added"}
+{"pairId": "p0256", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0257", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0258", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line disappeared; other lines shift"}
+{"pairId": "p0259", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0260", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /b->/a (+memory readout)"}
+{"pairId": "p0261", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0262", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay 9000->8000"}
+{"pairId": "p0263", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0264", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 4-8 added"}
+{"pairId": "p0265", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0266", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0267", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Note 2 draft reviewed->ready"}
+{"pairId": "p0268", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0269", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0270", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed 9s->4s"}
+{"pairId": "p0271", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0272", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 8->10"}
+{"pairId": "p0273", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0274", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0275", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0276", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0277", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0278", "label": "UNCERTAIN", "confidence": 3, "reason": "diff truncated 6/20; visible title-chrome churn only; body rev line hidden; length delta hints at unseen +2 change"}
+{"pairId": "p0279", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0280", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0281", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line disappeared; other lines shift"}
+{"pairId": "p0282", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0283", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0284", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 3->10"}
+{"pairId": "p0285", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0286", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Brave->Chrome"}
+{"pairId": "p0287", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0288", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0289", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay 8000->9000"}
+{"pairId": "p0290", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0291", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body L14 sentence replaced"}
+{"pairId": "p0292", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0293", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0294", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0295", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "code retryDelay changed"}
+{"pairId": "p0296", "label": "DIFFERENT_MOMENT", "confidence": 3, "reason": "body L12 title-like rev line changed"}
+{"pairId": "p0297", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0298", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0299", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Chrome->Brave"}
+{"pairId": "p0300", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0301", "label": "SAME_MOMENT", "confidence": 5, "reason": "memory-usage readout changed only"}
+{"pairId": "p0302", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body note 7 added"}
+{"pairId": "p0303", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body note 3 added"}
+{"pairId": "p0304", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body notes 8-9 added"}
+{"pairId": "p0305", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line appeared"}
+{"pairId": "p0306", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line disappeared"}
+{"pairId": "p0307", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "Quality and Owner values changed"}
+{"pairId": "p0308", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0309", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b"}
+{"pairId": "p0310", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b"}
+{"pairId": "p0311", "label": "SAME_MOMENT", "confidence": 5, "reason": "timer Elapsed line appeared"}
+{"pairId": "p0312", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body note 8 added"}
+{"pairId": "p0313", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0314", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0315", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0316", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0317", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0318", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}
+{"pairId": "p0319", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Reference URL /a->/b"}
+{"pairId": "p0320", "label": "SAME_MOMENT", "confidence": 5, "reason": "view counter 6->10"}
+{"pairId": "p0321", "label": "DIFFERENT_MOMENT", "confidence": 5, "reason": "body Status - Brave->Chrome"}
+{"pairId": "p0322", "label": "SAME_MOMENT", "confidence": 5, "reason": "content.equal=true, hashEqual=true, changedLineCount=0 (identical normalized content)"}

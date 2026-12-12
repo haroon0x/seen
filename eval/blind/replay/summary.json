@@ -1,0 +1,113 @@
+{
+  "mode": {
+    "order": "file",
+    "shuffleSeed": null,
+    "duplicates": "none",
+    "frameSource": "raw",
+    "recordedFrameMismatches": 0
+  },
+  "frames": {
+    "total": 106,
+    "inserted": 29,
+    "updated": 77,
+    "ignored": 0,
+    "ignoredByReason": {}
+  },
+  "snapshots": {
+    "distinct": 29,
+    "screenRows": 29,
+    "sightings": 106,
+    "sightingsPerScreen": 3.7
+  },
+  "duplicates": {
+    "exactGroups": 0,
+    "duplicateRows": 0,
+    "duplicateRate": 0
+  },
+  "selfCapture": {
+    "rows": 0,
+    "rate": 0
+  },
+  "timeline": {
+    "framesChecked": 106,
+    "hoursMatched": 106,
+    "hourAccuracy": 1
+  },
+  "surfaces": [
+    {
+      "surface": "brave|s14.seen.eval.localhost",
+      "frames": 8,
+      "snapshots": 1
+    },
+    {
+      "surface": "chrome|s01.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 1
+    },
+    {
+      "surface": "chrome|s02.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s03.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s04.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s05.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 1
+    },
+    {
+      "surface": "chrome|s06.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 1
+    },
+    {
+      "surface": "chrome|s07.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 1
+    },
+    {
+      "surface": "chrome|s08.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s09.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 7
+    },
+    {
+      "surface": "chrome|s10.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s11.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s12.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "chrome|s13.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 2
+    },
+    {
+      "surface": "msedge|s15.seen.eval.localhost",
+      "frames": 7,
+      "snapshots": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-11-27T11:07:38.028Z",
+  "partition": "/tmp/koi-eval-raw/replay-fixed2/partition.jsonl",
+  "totals": {
+    "pairs": 450,
+    "falseMerges": 0,
+    "falseSplits": 0
+  },
+  "byStratum": {},
+  "buckets": {},
+  "cases": []
+}

@@ -1,0 +1,32 @@
+node_modules/
+web-dist/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.seen-home/
+.koi-home/
+.seen/
+.DS_Store
+*.log
+.playwright/
+test-results/
+
+# Secrets and local state. Seen keeps these in its home directory
+# (SEEN_HOME, default ~/.seen). They must never be committed if a home
+# directory or config files end up inside this checkout.
+.env
+.env.*
+!.env.example
+config.json
+api-token
+assist-token
+effective-port
+identity.md
+mcp-servers.json
+backups/
+agent-workspace/
+assist-extension/
+# Packaging output from scripts/package.ts (compiled binaries and bundles).
+dist/

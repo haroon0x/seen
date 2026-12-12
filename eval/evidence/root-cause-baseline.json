@@ -1,0 +1,605 @@
+{
+  "generatedAt": "2026-11-27T11:07:37.927Z",
+  "partition": "/tmp/koi-eval-raw/replay-phase3/partition.jsonl",
+  "totals": {
+    "pairs": 450,
+    "falseMerges": 0,
+    "falseSplits": 45
+  },
+  "byStratum": {
+    "s03": {
+      "falseMerges": 0,
+      "falseSplits": 45
+    }
+  },
+  "buckets": {
+    "false-split:document-title-url-line-retained": 45
+  },
+  "cases": [
+    {
+      "pairId": "p0006",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0007",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 8 - Google Chrome",
+        "KoiEval Title 8: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 8 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0010",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 8 - Google Chrome",
+        "KoiEval Title 8: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 8 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0017",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0025",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 7 - Google Chrome",
+        "KoiEval Title 7: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 7 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0028",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 5 - Google Chrome",
+        "KoiEval Title 6: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 6 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0041",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0047",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 4 - Google Chrome",
+        "KoiEval Title 4: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 4 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0051",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0055",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0060",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 8 - Google Chrome",
+        "KoiEval Title 8: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 8 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0071",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 7 - Google Chrome",
+        "KoiEval Title 7: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 7 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0123",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0135",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 9 - Google Chrome",
+        "KoiEval Title 9: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 9 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0144",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 4 - Google Chrome",
+        "KoiEval Title 4: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 4 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0151",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0168",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0175",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 8 - Google Chrome",
+        "KoiEval Title 8: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 8 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0180",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0189",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0197",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0209",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 9 - Google Chrome",
+        "KoiEval Title 9: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 9 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0212",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 9 - Google Chrome",
+        "KoiEval Title 9: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 9 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0224",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 5 - Google Chrome",
+        "KoiEval Title 6: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 6 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0234",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 3 - Google Chrome",
+        "KoiEval Title 3: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 3 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0241",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0246",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0276",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 5 - Google Chrome",
+        "KoiEval Title 6: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 6 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0284",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 7 - Google Chrome",
+        "KoiEval Title 7: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 7 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0285",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0291",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0295",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0296",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 9 - Google Chrome",
+        "KoiEval Title 9: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 9 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0298",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 7 - Google Chrome",
+        "KoiEval Title 7: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 7 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0300",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0338",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0352",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0369",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0378",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 11 - Google Chrome",
+        "KoiEval Title 12: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 12 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0392",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 9 - Google Chrome",
+        "KoiEval Title 9: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 9 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0395",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 10 - Google Chrome",
+        "KoiEval Title 10: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 10 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0396",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 8 - Google Chrome",
+        "KoiEval Title 8: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 8 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0400",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0429",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 13 - Google Chrome",
+        "KoiEval Title 13: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 13 - Memory usage - 20.7 MB"
+      ]
+    },
+    {
+      "pairId": "p0441",
+      "stratum": "s03",
+      "label": "SAME_MOMENT",
+      "predicted": "split",
+      "sameSnapshot": false,
+      "cause": "false-split:document-title-url-line-retained",
+      "evidenceLines": [
+        "KoiEval Title 9 - Google Chrome",
+        "KoiEval Title 9: http://title.seen.eval.localhost:7788/title",
+        "KoiEval Title 9 - Memory usage - 20.7 MB"
+      ]
+    }
+  ]
+}

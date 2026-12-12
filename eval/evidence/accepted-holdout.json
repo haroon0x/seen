@@ -1,0 +1,945 @@
+{
+  "generatedAt": "2026-11-27T11:06:16.725Z",
+  "split": "holdout",
+  "thresholdsSha256": "05741cb1bdc7965716e1c84ca1d3ee4146b59e38f6ac4dbfea5476939767e7ed",
+  "counts": {
+    "pairs": 450,
+    "labeled": 450,
+    "unlabeled": 0,
+    "uncertain": 0,
+    "gatePairs": 140,
+    "trainPairs": 310,
+    "holdoutPairs": 140
+  },
+  "metrics": {
+    "pairs": 140,
+    "labeled": 140,
+    "same": 119,
+    "different": 21,
+    "uncertain": 0,
+    "truePositives": 119,
+    "falsePositives": 0,
+    "trueNegatives": 21,
+    "falseNegatives": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1,
+    "falseMergeRate": 0,
+    "accuracy": 1
+  },
+  "intervals": {
+    "confidence": 0.95,
+    "resamples": 10000,
+    "precision": {
+      "point": 1,
+      "low": 1,
+      "high": 1
+    },
+    "recall": {
+      "point": 1,
+      "low": 1,
+      "high": 1
+    },
+    "f1": {
+      "point": 1,
+      "low": 1,
+      "high": 1
+    },
+    "falseMergeRate": {
+      "point": 0,
+      "low": 0,
+      "high": 0
+    }
+  },
+  "byStratum": {
+    "s01": {
+      "name": "timer-only",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s02": {
+      "name": "counter-only",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s03": {
+      "name": "title-chrome-only",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s04": {
+      "name": "focus-only",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s05": {
+      "name": "substantive-body",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 7,
+        "different": 7,
+        "uncertain": 0,
+        "truePositives": 7,
+        "falsePositives": 0,
+        "trueNegatives": 7,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": {
+          "point": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "s06": {
+      "name": "chat-change",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 0,
+        "different": 14,
+        "uncertain": 0,
+        "truePositives": 0,
+        "falsePositives": 0,
+        "trueNegatives": 14,
+        "falseNegatives": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falseMergeRate": {
+          "point": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "s07": {
+      "name": "long-page",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s08": {
+      "name": "short-page",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s09": {
+      "name": "nested-ui",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    },
+    "s10": {
+      "name": "repeat-visit",
+      "metrics": {
+        "pairs": 14,
+        "labeled": 14,
+        "same": 14,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 14,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 4000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      }
+    }
+  },
+  "subsets": {
+    "trivial": {
+      "name": "trivial-identical",
+      "description": "Pairs whose two frames have byte-identical normalized content (no changed lines)",
+      "pairs": 63,
+      "labeled": 63,
+      "same": 63,
+      "different": 0,
+      "metrics": {
+        "pairs": 63,
+        "labeled": 63,
+        "same": 63,
+        "different": 0,
+        "uncertain": 0,
+        "truePositives": 63,
+        "falsePositives": 0,
+        "trueNegatives": 0,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 10000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": null
+      },
+      "byStratum": {
+        "s04": {
+          "name": "focus-only",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s05": {
+          "name": "substantive-body",
+          "metrics": {
+            "pairs": 7,
+            "labeled": 7,
+            "same": 7,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 7,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s07": {
+          "name": "long-page",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s08": {
+          "name": "short-page",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s09": {
+          "name": "nested-ui",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        }
+      }
+    },
+    "nonTrivial": {
+      "name": "non-trivial",
+      "description": "Pairs where the normalized content differs (content.equal == false or changedLineCount > 0)",
+      "pairs": 77,
+      "labeled": 77,
+      "same": 56,
+      "different": 21,
+      "metrics": {
+        "pairs": 77,
+        "labeled": 77,
+        "same": 56,
+        "different": 21,
+        "uncertain": 0,
+        "truePositives": 56,
+        "falsePositives": 0,
+        "trueNegatives": 21,
+        "falseNegatives": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "falseMergeRate": 0,
+        "accuracy": 1
+      },
+      "intervals": {
+        "confidence": 0.95,
+        "resamples": 10000,
+        "precision": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "recall": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "f1": {
+          "point": 1,
+          "low": 1,
+          "high": 1
+        },
+        "falseMergeRate": {
+          "point": 0,
+          "low": 0,
+          "high": 0
+        }
+      },
+      "byStratum": {
+        "s01": {
+          "name": "timer-only",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s02": {
+          "name": "counter-only",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s03": {
+          "name": "title-chrome-only",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s05": {
+          "name": "substantive-body",
+          "metrics": {
+            "pairs": 7,
+            "labeled": 7,
+            "same": 0,
+            "different": 7,
+            "uncertain": 0,
+            "truePositives": 0,
+            "falsePositives": 0,
+            "trueNegatives": 7,
+            "falseNegatives": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s06": {
+          "name": "chat-change",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 0,
+            "different": 14,
+            "uncertain": 0,
+            "truePositives": 0,
+            "falsePositives": 0,
+            "trueNegatives": 14,
+            "falseNegatives": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        },
+        "s10": {
+          "name": "repeat-visit",
+          "metrics": {
+            "pairs": 14,
+            "labeled": 14,
+            "same": 14,
+            "different": 0,
+            "uncertain": 0,
+            "truePositives": 14,
+            "falsePositives": 0,
+            "trueNegatives": 0,
+            "falseNegatives": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "falseMergeRate": 0,
+            "accuracy": 1
+          }
+        }
+      }
+    }
+  },
+  "contentRetention": {
+    "checked": 67,
+    "retained": 67,
+    "rate": 1,
+    "skipped": 15
+  },
+  "system": {
+    "duplicateRowRate": 0,
+    "selfCaptureRate": 0,
+    "timelineHourAccuracy": 1,
+    "ingestLatencyP95Ms": 3.111,
+    "agentWalkP95Ms": 624
+  },
+  "gates": [
+    {
+      "metric": "pairwise_merge_precision",
+      "label": "Pairwise merge precision (of pairs the policy puts in one snapshot, the share labeled same moment)",
+      "direction": "higher",
+      "point": 0.93,
+      "ciBound": 0.85,
+      "observed": 1,
+      "observedCiBound": 1,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "pairwise_merge_recall",
+      "label": "Pairwise merge recall (of pairs labeled same moment, the share the policy puts in one snapshot)",
+      "direction": "higher",
+      "point": 0.8,
+      "ciBound": 0.72,
+      "observed": 1,
+      "observedCiBound": 1,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "pairwise_merge_f1",
+      "label": "Harmonic mean of pairwise merge precision and recall",
+      "direction": "higher",
+      "point": 0.86,
+      "ciBound": 0.78,
+      "observed": 1,
+      "observedCiBound": 1,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "false_merge_rate",
+      "label": "Share of pairs labeled different moment that the policy wrongly puts in one snapshot",
+      "direction": "lower",
+      "point": 0.05,
+      "ciBound": 0.1,
+      "observed": 0,
+      "observedCiBound": 0,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "content_retention_rate",
+      "label": "Share of substantive changed lines from distinct-moment pairs still present in the stored body of their own snapshot",
+      "direction": "higher",
+      "point": 0.98,
+      "ciBound": null,
+      "observed": 1,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "duplicate_row_rate",
+      "label": "Exact duplicate rows per screen snapshot in the replay database (duplicate rows / screen rows)",
+      "direction": "lower",
+      "point": 0.01,
+      "ciBound": null,
+      "observed": 0,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "self_capture_rate",
+      "label": "Koi UI rows as a share of replayed snapshots",
+      "direction": "lower",
+      "point": 0,
+      "ciBound": null,
+      "observed": 0,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "timeline_hour_accuracy",
+      "label": "Share of accepted frames credited to the activity hour of their frozen capture clock",
+      "direction": "higher",
+      "point": 0.99,
+      "ciBound": null,
+      "observed": 1,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "ingest_latency_p95_ms",
+      "label": "p95 wall time of one ingestFrame call during replay",
+      "direction": "lower",
+      "point": 50,
+      "ciBound": null,
+      "observed": 3.111,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "agent_uia_walk_p95_ms",
+      "label": "p95 UIA tree walk duration measured by the Windows capture agent",
+      "direction": "lower",
+      "point": 1500,
+      "ciBound": null,
+      "observed": 624,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "stratum:timer-only:recall",
+      "label": "Timer-only pairs must merge as one moment",
+      "direction": "higher",
+      "point": 0.9,
+      "ciBound": null,
+      "observed": 1,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "stratum:counter-only:recall",
+      "label": "Counter-only pairs must merge as one moment",
+      "direction": "higher",
+      "point": 0.9,
+      "ciBound": null,
+      "observed": 1,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "stratum:title-chrome-only:recall",
+      "label": "Window-title and chrome-only pairs must merge as one moment",
+      "direction": "higher",
+      "point": 0.8,
+      "ciBound": null,
+      "observed": 1,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "stratum:focus-only:recall",
+      "label": "Focus-only pairs must merge as one moment",
+      "direction": "higher",
+      "point": 0.9,
+      "ciBound": null,
+      "observed": 1,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "stratum:substantive-body:falseMergeRate",
+      "label": "Substantive paragraph changes must not merge",
+      "direction": "lower",
+      "point": 0.02,
+      "ciBound": null,
+      "observed": 0,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    },
+    {
+      "metric": "stratum:chat-change:falseMergeRate",
+      "label": "Changed chat messages must not merge",
+      "direction": "lower",
+      "point": 0.02,
+      "ciBound": null,
+      "observed": 0,
+      "observedCiBound": null,
+      "pass": true,
+      "reason": "met"
+    }
+  ],
+  "verdict": "PASS",
+  "missingLabels": [],
+  "notes": [
+    "labels are authoritative: 450 packet pairs, 450 labeled, 0 uncertain"
+  ]
+}

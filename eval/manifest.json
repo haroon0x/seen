@@ -1,0 +1,221 @@
+{
+  "generatedAt": "2026-11-27T10:42:12.687Z",
+  "redacted": true,
+  "captures": {
+    "frames": 110,
+    "surfaces": {
+      "chrome-timer": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "timer-only",
+        "app": "chrome",
+        "domain": "timer.seen.eval.localhost"
+      },
+      "chrome-counter": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "counter-only",
+        "app": "chrome",
+        "domain": "counter.seen.eval.localhost"
+      },
+      "chrome-title": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "title-chrome-only",
+        "app": "chrome",
+        "domain": "title.seen.eval.localhost"
+      },
+      "chrome-focus": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "focus-only",
+        "app": "chrome",
+        "domain": "focus.seen.eval.localhost"
+      },
+      "chrome-article": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "substantive-body",
+        "app": "chrome",
+        "domain": "article.seen.eval.localhost"
+      },
+      "chrome-chat": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "chat-change",
+        "app": "chrome",
+        "domain": "chat.seen.eval.localhost"
+      },
+      "chrome-long": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "long-page",
+        "app": "chrome",
+        "domain": "long.seen.eval.localhost"
+      },
+      "edge-short": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "short-page",
+        "app": "msedge",
+        "domain": "short.seen.eval.localhost"
+      },
+      "brave-nested": {
+        "frames": 10,
+        "pairs": 45,
+        "stratum": "nested-ui",
+        "app": "brave",
+        "domain": "nested.seen.eval.localhost"
+      },
+      "chrome-timer-visits": {
+        "frames": 20,
+        "pairs": 45,
+        "stratum": "repeat-visit",
+        "app": "chrome",
+        "domain": "timer-revisit.seen.eval.localhost"
+      }
+    },
+    "browsers": [
+      "brave",
+      "chrome",
+      "msedge"
+    ],
+    "mode": "offscreen-no-activation-uia",
+    "surfacesCount": 10,
+    "uiaWalkMs": {
+      "p50": 320,
+      "p95": 624,
+      "max": 865
+    },
+    "captureMs": {
+      "p50": 340,
+      "p95": 1112,
+      "max": 1353
+    },
+    "nodeCount": {
+      "p50": 44,
+      "p95": 92,
+      "max": 92
+    },
+    "framesByStratum": {
+      "timer-only": 10,
+      "counter-only": 10,
+      "title-chrome-only": 10,
+      "focus-only": 10,
+      "substantive-body": 10,
+      "chat-change": 10,
+      "long-page": 10,
+      "short-page": 10,
+      "nested-ui": 10,
+      "repeat-visit": 20
+    }
+  },
+  "pairs": {
+    "total": 450,
+    "byStratum": {
+      "timer-only": {
+        "code": "s01",
+        "pairs": 45,
+        "frames": 10
+      },
+      "counter-only": {
+        "code": "s02",
+        "pairs": 45,
+        "frames": 10
+      },
+      "title-chrome-only": {
+        "code": "s03",
+        "pairs": 45,
+        "frames": 10
+      },
+      "focus-only": {
+        "code": "s04",
+        "pairs": 45,
+        "frames": 10
+      },
+      "substantive-body": {
+        "code": "s05",
+        "pairs": 45,
+        "frames": 10
+      },
+      "chat-change": {
+        "code": "s06",
+        "pairs": 45,
+        "frames": 10
+      },
+      "long-page": {
+        "code": "s07",
+        "pairs": 45,
+        "frames": 10
+      },
+      "short-page": {
+        "code": "s08",
+        "pairs": 45,
+        "frames": 10
+      },
+      "nested-ui": {
+        "code": "s09",
+        "pairs": 45,
+        "frames": 10
+      },
+      "repeat-visit": {
+        "code": "s10",
+        "pairs": 45,
+        "frames": 20
+      }
+    },
+    "files": {
+      "pairs": "eval/pairs/pairs.jsonl",
+      "labelsTemplate": "eval/pairs/LABEL-TEMPLATE.csv",
+      "schema": "eval/pairs/SCHEMA.md",
+      "instructions": "eval/pairs/LABEL-INSTRUCTIONS.md"
+    }
+  },
+  "replay": {
+    "partitionSha256": "a0b4c32dc314114372ede850540bad1f23fa3b818d7ae3c54c7e3282bf59caed",
+    "frames": {
+      "total": 110,
+      "inserted": 28,
+      "updated": 82,
+      "ignored": 0,
+      "ignoredByReason": {}
+    },
+    "snapshots": {
+      "distinct": 28,
+      "screenRows": 28,
+      "sightings": 110,
+      "sightingsPerScreen": 3.9
+    },
+    "duplicates": {
+      "exactGroups": 0,
+      "duplicateRows": 0,
+      "duplicateRate": 0
+    },
+    "timeline": {
+      "framesChecked": 110,
+      "hoursMatched": 110,
+      "hourAccuracy": 1
+    },
+    "ingestLatencyMs": {
+      "samples": 110,
+      "p50": 0.73,
+      "p95": 2.732,
+      "max": 6.363
+    }
+  },
+  "privacy": {
+    "rawCorpus": "local temp only (default /tmp/koi-eval-raw), never committed",
+    "committedContent": "synthetic local-page text, redacted and truncated to 200 chars per excerpt",
+    "omittedFromRepo": [
+      "raw UIA node trees",
+      "process ids, window handles, thread ids",
+      "full frame content and bodies",
+      "absolute file paths"
+    ]
+  },
+  "commands": {
+    "capture": "bun src/eval/corpus-capture.ts --out /tmp/koi-eval-raw --frames 10 --interval 2",
+    "replay": "bun src/eval/replay.ts --journal /tmp/koi-eval-raw/corpus.frames.jsonl --out /tmp/koi-eval-raw/replay",
+    "pairs": "bun src/eval/build-pairs.ts --corpus /tmp/koi-eval-raw/corpus.frames.jsonl --out eval/pairs"
+  }
+}

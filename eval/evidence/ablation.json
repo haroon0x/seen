@@ -1,0 +1,1202 @@
+{
+  "generatedAt": "2026-11-27T11:04:06.270Z",
+  "splitContract": {
+    "trainFraction": 0.7,
+    "seed": 20261127,
+    "gateOn": "holdout"
+  },
+  "production": "current production policy (real ingestFrame replay)",
+  "variants": [
+    {
+      "variant": "current_production",
+      "description": "Real src/memory/ingest.ts replay: title strip, boilerplate strip, exact hash, recent volatile near-duplicate",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 105,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 14,
+          "precision": 1,
+          "recall": 0.8824,
+          "f1": 0.9375,
+          "falseMergeRate": 0,
+          "accuracy": 0.9
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.8824,
+            "low": 0.822,
+            "high": 0.9391
+          },
+          "f1": {
+            "point": 0.9375,
+            "low": 0.9023,
+            "high": 0.9686
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 42,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 14,
+            "precision": 1,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "falseMergeRate": 0,
+            "accuracy": 0.8182
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 10000,
+            "precision": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.75,
+              "low": 0.6316,
+              "high": 0.8571
+            },
+            "f1": {
+              "point": 0.8571,
+              "low": 0.7742,
+              "high": 0.9231
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 337,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 45,
+          "precision": 1,
+          "recall": 0.8822,
+          "f1": 0.9374,
+          "falseMergeRate": 0,
+          "accuracy": 0.9
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 135,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 45,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "falseMergeRate": 0,
+          "accuracy": 0.8185
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 1,
+      "versusProduction": null
+    },
+    {
+      "variant": "exact_hash",
+      "description": "Merge only when surface + raw content are byte-identical (no title strip, no volatile handling)",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 63,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 56,
+          "precision": 1,
+          "recall": 0.5294,
+          "f1": 0.6923,
+          "falseMergeRate": 0,
+          "accuracy": 0.6
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.5294,
+            "low": 0.4407,
+            "high": 0.6179
+          },
+          "f1": {
+            "point": 0.6923,
+            "low": 0.6118,
+            "high": 0.7638
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 0,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 56,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "falseMergeRate": 0,
+            "accuracy": 0.2727
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": null,
+            "recall": {
+              "point": 0,
+              "low": 0,
+              "high": 0
+            },
+            "f1": null,
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 202,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 180,
+          "precision": 1,
+          "recall": 0.5288,
+          "f1": 0.6918,
+          "falseMergeRate": 0,
+          "accuracy": 0.6
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 0,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 180,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falseMergeRate": 0,
+          "accuracy": 0.2742
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 1,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 84,
+          "discordantB": 42,
+          "discordantC": 0,
+          "pValue": 4.547473508864641e-13
+        },
+        "holdoutAccuracyDelta": {
+          "point": -0.3,
+          "low": -0.37857142857142856,
+          "high": -0.22857142857142856
+        }
+      }
+    },
+    {
+      "variant": "stripped_hash",
+      "description": "Strip window/title lines, then merge only on exact stripped content",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 65,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 54,
+          "precision": 1,
+          "recall": 0.5462,
+          "f1": 0.7065,
+          "falseMergeRate": 0,
+          "accuracy": 0.6143
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.5462,
+            "low": 0.4583,
+            "high": 0.6348
+          },
+          "f1": {
+            "point": 0.7065,
+            "low": 0.6286,
+            "high": 0.7766
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 2,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 54,
+            "precision": 1,
+            "recall": 0.0357,
+            "f1": 0.069,
+            "falseMergeRate": 0,
+            "accuracy": 0.2987
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.0357,
+              "low": 0,
+              "high": 0.0909
+            },
+            "f1": {
+              "point": 0.069,
+              "low": 0.0323,
+              "high": 0.1695
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 204,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 178,
+          "precision": 1,
+          "recall": 0.534,
+          "f1": 0.6962,
+          "falseMergeRate": 0,
+          "accuracy": 0.6044
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 2,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 178,
+          "precision": 1,
+          "recall": 0.0111,
+          "f1": 0.022,
+          "falseMergeRate": 0,
+          "accuracy": 0.2823
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 1,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 86,
+          "discordantB": 40,
+          "discordantC": 0,
+          "pValue": 1.8189894035458565e-12
+        },
+        "holdoutAccuracyDelta": {
+          "point": -0.2857142857142857,
+          "low": -0.36428571428571427,
+          "high": -0.21428571428571427
+        }
+      }
+    },
+    {
+      "variant": "focus_in_hash",
+      "description": "Stripped content plus focus identity in the hash (the pre-Phase-1 bug)",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 48,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 71,
+          "precision": 1,
+          "recall": 0.4034,
+          "f1": 0.5749,
+          "falseMergeRate": 0,
+          "accuracy": 0.4929
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.4034,
+            "low": 0.3162,
+            "high": 0.4919
+          },
+          "f1": {
+            "point": 0.5749,
+            "low": 0.4805,
+            "high": 0.6595
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 2,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 54,
+            "precision": 1,
+            "recall": 0.0357,
+            "f1": 0.069,
+            "falseMergeRate": 0,
+            "accuracy": 0.2987
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.0357,
+              "low": 0,
+              "high": 0.0909
+            },
+            "f1": {
+              "point": 0.069,
+              "low": 0.0323,
+              "high": 0.1695
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 157,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 225,
+          "precision": 1,
+          "recall": 0.411,
+          "f1": 0.5826,
+          "falseMergeRate": 0,
+          "accuracy": 0.5
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 2,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 178,
+          "precision": 1,
+          "recall": 0.0111,
+          "f1": 0.022,
+          "falseMergeRate": 0,
+          "accuracy": 0.2823
+        }
+      },
+      "duplicateRowRate": 0.08196721311475409,
+      "contentRetentionRate": 1,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 69,
+          "discordantB": 57,
+          "discordantC": 0,
+          "pValue": 1.3877787807814457e-17
+        },
+        "holdoutAccuracyDelta": {
+          "point": -0.40714285714285714,
+          "low": -0.4928571428571429,
+          "high": -0.32857142857142857
+        }
+      }
+    },
+    {
+      "variant": "volatile_token_normalization",
+      "description": "Normalize clock/counter/memory/percentage/numbers to placeholders, then exact hash",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 108,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 11,
+          "precision": 1,
+          "recall": 0.9076,
+          "f1": 0.9515,
+          "falseMergeRate": 0,
+          "accuracy": 0.9214
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.9076,
+            "low": 0.8512,
+            "high": 0.9573
+          },
+          "f1": {
+            "point": 0.9515,
+            "low": 0.9196,
+            "high": 0.9782
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 45,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 11,
+            "precision": 1,
+            "recall": 0.8036,
+            "f1": 0.8911,
+            "falseMergeRate": 0,
+            "accuracy": 0.8571
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.8036,
+              "low": 0.6964,
+              "high": 0.902
+            },
+            "f1": {
+              "point": 0.8911,
+              "low": 0.8211,
+              "high": 0.9485
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 350,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 32,
+          "precision": 1,
+          "recall": 0.9162,
+          "f1": 0.9563,
+          "falseMergeRate": 0,
+          "accuracy": 0.9289
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 148,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 32,
+          "precision": 1,
+          "recall": 0.8222,
+          "f1": 0.9024,
+          "falseMergeRate": 0,
+          "accuracy": 0.871
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 1,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 129,
+          "discordantB": 3,
+          "discordantC": 6,
+          "pValue": 0.5078125
+        },
+        "holdoutAccuracyDelta": {
+          "point": 0.02142857142857143,
+          "low": -0.02142857142857143,
+          "high": 0.06428571428571428
+        }
+      }
+    },
+    {
+      "variant": "volatile_line_drop",
+      "description": "Drop short volatile chrome lines, then exact hash",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 105,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 14,
+          "precision": 1,
+          "recall": 0.8824,
+          "f1": 0.9375,
+          "falseMergeRate": 0,
+          "accuracy": 0.9
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.8824,
+            "low": 0.822,
+            "high": 0.9391
+          },
+          "f1": {
+            "point": 0.9375,
+            "low": 0.9023,
+            "high": 0.9686
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 42,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 14,
+            "precision": 1,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "falseMergeRate": 0,
+            "accuracy": 0.8182
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.75,
+              "low": 0.6349,
+              "high": 0.8621
+            },
+            "f1": {
+              "point": 0.8571,
+              "low": 0.7767,
+              "high": 0.9259
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 337,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 45,
+          "precision": 1,
+          "recall": 0.8822,
+          "f1": 0.9374,
+          "falseMergeRate": 0,
+          "accuracy": 0.9
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 135,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 45,
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "falseMergeRate": 0,
+          "accuracy": 0.8185
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 1,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 126,
+          "discordantB": 0,
+          "discordantC": 0,
+          "pValue": 1
+        },
+        "holdoutAccuracyDelta": {
+          "point": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "variant": "title_url_fix_hash",
+      "description": "Stripped content that also drops title + URL document-name lines, then exact hash (proposed fix, hash only)",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 69,
+          "falsePositives": 0,
+          "trueNegatives": 21,
+          "falseNegatives": 50,
+          "precision": 1,
+          "recall": 0.5798,
+          "f1": 0.734,
+          "falseMergeRate": 0,
+          "accuracy": 0.6429
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.5798,
+            "low": 0.4917,
+            "high": 0.6694
+          },
+          "f1": {
+            "point": 0.734,
+            "low": 0.6592,
+            "high": 0.802
+          },
+          "falseMergeRate": {
+            "point": 0,
+            "low": 0,
+            "high": 0
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 6,
+            "falsePositives": 0,
+            "trueNegatives": 21,
+            "falseNegatives": 50,
+            "precision": 1,
+            "recall": 0.1071,
+            "f1": 0.1935,
+            "falseMergeRate": 0,
+            "accuracy": 0.3506
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.1071,
+              "low": 0.0345,
+              "high": 0.1961
+            },
+            "f1": {
+              "point": 0.1935,
+              "low": 0.0667,
+              "high": 0.3279
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 219,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 163,
+          "precision": 1,
+          "recall": 0.5733,
+          "f1": 0.7288,
+          "falseMergeRate": 0,
+          "accuracy": 0.6378
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 17,
+          "falsePositives": 0,
+          "trueNegatives": 68,
+          "falseNegatives": 163,
+          "precision": 1,
+          "recall": 0.0944,
+          "f1": 0.1726,
+          "falseMergeRate": 0,
+          "accuracy": 0.3427
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 1,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 90,
+          "discordantB": 40,
+          "discordantC": 4,
+          "pValue": 1.7051434042514302e-8
+        },
+        "holdoutAccuracyDelta": {
+          "point": -0.2571428571428571,
+          "low": -0.34285714285714286,
+          "high": -0.17857142857142858
+        }
+      }
+    },
+    {
+      "variant": "recent_similarity_0.95",
+      "description": "Merge into the most recent same-surface snapshot within 30 min when line Jaccard >= 0.95",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 65,
+          "falsePositives": 1,
+          "trueNegatives": 20,
+          "falseNegatives": 54,
+          "precision": 0.9848,
+          "recall": 0.5462,
+          "f1": 0.7027,
+          "falseMergeRate": 0.0476,
+          "accuracy": 0.6071
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 0.9848,
+            "low": 0.95,
+            "high": 1
+          },
+          "recall": {
+            "point": 0.5462,
+            "low": 0.4583,
+            "high": 0.6348
+          },
+          "f1": {
+            "point": 0.7027,
+            "low": 0.625,
+            "high": 0.7723
+          },
+          "falseMergeRate": {
+            "point": 0.0476,
+            "low": 0,
+            "high": 0.1667
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 2,
+            "falsePositives": 1,
+            "trueNegatives": 20,
+            "falseNegatives": 54,
+            "precision": 0.6667,
+            "recall": 0.0357,
+            "f1": 0.0678,
+            "falseMergeRate": 0.0476,
+            "accuracy": 0.2857
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 0.6667,
+              "low": 0,
+              "high": 1
+            },
+            "recall": {
+              "point": 0.0357,
+              "low": 0,
+              "high": 0.0909
+            },
+            "f1": {
+              "point": 0.0678,
+              "low": 0.0317,
+              "high": 0.1667
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 205,
+          "falsePositives": 5,
+          "trueNegatives": 63,
+          "falseNegatives": 177,
+          "precision": 0.9762,
+          "recall": 0.5366,
+          "f1": 0.6926,
+          "falseMergeRate": 0.0735,
+          "accuracy": 0.5956
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 3,
+          "falsePositives": 5,
+          "trueNegatives": 63,
+          "falseNegatives": 177,
+          "precision": 0.375,
+          "recall": 0.0167,
+          "f1": 0.0319,
+          "falseMergeRate": 0.0735,
+          "accuracy": 0.2661
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 0.9230769230769231,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 85,
+          "discordantB": 41,
+          "discordantC": 0,
+          "pValue": 9.094947017729282e-13
+        },
+        "holdoutAccuracyDelta": {
+          "point": -0.29285714285714287,
+          "low": -0.37142857142857144,
+          "high": -0.22142857142857142
+        }
+      }
+    },
+    {
+      "variant": "recent_similarity_0.80",
+      "description": "Merge into the most recent same-surface snapshot within 30 min when line Jaccard >= 0.80",
+      "holdout": {
+        "metrics": {
+          "pairs": 140,
+          "labeled": 140,
+          "same": 119,
+          "different": 21,
+          "uncertain": 0,
+          "truePositives": 119,
+          "falsePositives": 11,
+          "trueNegatives": 10,
+          "falseNegatives": 0,
+          "precision": 0.9154,
+          "recall": 1,
+          "f1": 0.9558,
+          "falseMergeRate": 0.5238,
+          "accuracy": 0.9214
+        },
+        "intervals": {
+          "confidence": 0.95,
+          "resamples": 10000,
+          "precision": {
+            "point": 0.9154,
+            "low": 0.864,
+            "high": 0.9609
+          },
+          "recall": {
+            "point": 1,
+            "low": 1,
+            "high": 1
+          },
+          "f1": {
+            "point": 0.9558,
+            "low": 0.927,
+            "high": 0.9801
+          },
+          "falseMergeRate": {
+            "point": 0.5238,
+            "low": 0.3125,
+            "high": 0.75
+          }
+        },
+        "nonTrivial": {
+          "metrics": {
+            "pairs": 77,
+            "labeled": 77,
+            "same": 56,
+            "different": 21,
+            "uncertain": 0,
+            "truePositives": 56,
+            "falsePositives": 11,
+            "trueNegatives": 10,
+            "falseNegatives": 0,
+            "precision": 0.8358,
+            "recall": 1,
+            "f1": 0.9106,
+            "falseMergeRate": 0.5238,
+            "accuracy": 0.8571
+          },
+          "intervals": {
+            "confidence": 0.95,
+            "resamples": 4000,
+            "precision": {
+              "point": 0.8358,
+              "low": 0.7463,
+              "high": 0.9167
+            },
+            "recall": {
+              "point": 1,
+              "low": 1,
+              "high": 1
+            },
+            "f1": {
+              "point": 0.9106,
+              "low": 0.8547,
+              "high": 0.9565
+            },
+            "falseMergeRate": null
+          }
+        }
+      },
+      "all": {
+        "metrics": {
+          "pairs": 450,
+          "labeled": 450,
+          "same": 382,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 382,
+          "falsePositives": 44,
+          "trueNegatives": 24,
+          "falseNegatives": 0,
+          "precision": 0.8967,
+          "recall": 1,
+          "f1": 0.9455,
+          "falseMergeRate": 0.6471,
+          "accuracy": 0.9022
+        },
+        "nonTrivial": {
+          "pairs": 248,
+          "labeled": 248,
+          "same": 180,
+          "different": 68,
+          "uncertain": 0,
+          "truePositives": 180,
+          "falsePositives": 44,
+          "trueNegatives": 24,
+          "falseNegatives": 0,
+          "precision": 0.8036,
+          "recall": 1,
+          "f1": 0.8911,
+          "falseMergeRate": 0.6471,
+          "accuracy": 0.8226
+        }
+      },
+      "duplicateRowRate": 0,
+      "contentRetentionRate": 0.6666666666666666,
+      "versusProduction": {
+        "mcnemar": {
+          "productionCorrect": 126,
+          "variantCorrect": 129,
+          "discordantB": 11,
+          "discordantC": 14,
+          "pValue": 0.6900379657745361
+        },
+        "holdoutAccuracyDelta": {
+          "point": 0.02142857142857143,
+          "low": -0.05,
+          "high": 0.09285714285714286
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Every simulated variant is a pure identity function over the same resolved frames; production code is not weakened to run one.",
+    "All variants run on the same 70/30 stratified split; holdout is the gate split.",
+    "Content retention is measured only for pairs the variant keeps apart; simulated variants do not mutate stored content, so their retention is 1 by construction.",
+    "Paired tests: McNemar exact test on per-pair correctness versus production, plus a paired bootstrap accuracy delta (95%)."
+  ]
+}

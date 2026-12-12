@@ -1,0 +1,81 @@
+{
+  "mode": {
+    "order": "file",
+    "shuffleSeed": null,
+    "duplicates": "none",
+    "frameSource": "raw",
+    "recordedFrameMismatches": 0
+  },
+  "frames": {
+    "total": 18,
+    "inserted": 9,
+    "updated": 7,
+    "ignored": 2,
+    "ignoredByReason": {
+      "secure_input": 1,
+      "blacklisted": 1
+    }
+  },
+  "snapshots": {
+    "distinct": 9,
+    "screenRows": 9,
+    "sightings": 16,
+    "sightingsPerScreen": 1.8
+  },
+  "duplicates": {
+    "exactGroups": 0,
+    "duplicateRows": 0,
+    "duplicateRate": 0
+  },
+  "selfCapture": {
+    "rows": 0,
+    "rate": 0
+  },
+  "timeline": {
+    "framesChecked": 16,
+    "hoursMatched": 16,
+    "hourAccuracy": 1
+  },
+  "surfaces": [
+    {
+      "surface": "google chrome|article.conf.localhost",
+      "frames": 2,
+      "snapshots": 2
+    },
+    {
+      "surface": "google chrome|chat.conf.localhost",
+      "frames": 3,
+      "snapshots": 3
+    },
+    {
+      "surface": "google chrome|clock-jump.conf.localhost",
+      "frames": 2,
+      "snapshots": 1
+    },
+    {
+      "surface": "google chrome|dst.conf.localhost",
+      "frames": 2,
+      "snapshots": 1
+    },
+    {
+      "surface": "google chrome|localhost",
+      "frames": 1,
+      "snapshots": 0
+    },
+    {
+      "surface": "google chrome|secure.conf.localhost",
+      "frames": 1,
+      "snapshots": 0
+    },
+    {
+      "surface": "google chrome|timer-shift.conf.localhost",
+      "frames": 4,
+      "snapshots": 1
+    },
+    {
+      "surface": "google chrome|title-race.conf.localhost",
+      "frames": 3,
+      "snapshots": 1
+    }
+  ]
+}

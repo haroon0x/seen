@@ -1,0 +1,34 @@
+{
+  "protocol": "phase1-capture-identity-v1",
+  "labelerTask": "task-2",
+  "frozenAt": "2026-11-27T10:58:56Z",
+  "files": {
+    "csv": {
+      "path": "eval/pairs/LABEL-TEMPLATE.csv",
+      "bytes": 8905,
+      "sha256": "4913fcaf43cbb5f50e90bd44e1bb6902ba28d051aff3765372f32751a767df78"
+    },
+    "audit": {
+      "path": "eval/pairs/labels.jsonl",
+      "bytes": 107111,
+      "sha256": "263dee3ec591c0b543f78687da3d914c30d4f8d0cc7b42f6d7c969186af6fd6c"
+    },
+    "notes": {
+      "path": "eval/pairs/LABEL-NOTES.md",
+      "bytes": 9945,
+      "sha256": "00819c77d535e1b1732bc60f1aadd02f8e47a2ae59d51be142b1797756bbb8e1"
+    },
+    "pairs": {
+      "path": "eval/pairs/pairs.jsonl",
+      "bytes": 662276,
+      "sha256": "35fac05cfcf0e3d0e8249f852c9f558d27899a1cc4e469dbd217152d80fea48e"
+    }
+  },
+  "labels": {
+    "SAME_MOMENT": 382,
+    "DIFFERENT_MOMENT": 68,
+    "UNCERTAIN": 0,
+    "total": 450
+  },
+  "note": "Labels are authoritative for scoring. Do not edit after this freeze."
+}

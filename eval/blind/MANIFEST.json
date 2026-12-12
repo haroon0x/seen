@@ -1,0 +1,287 @@
+{
+  "generatedAt": "2026-11-27T11:38:02.652Z",
+  "redacted": true,
+  "captures": {
+    "frames": 106,
+    "surfaces": {
+      "surface-01": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "title-stamp-race",
+        "app": "chrome",
+        "domain": "s01.seen.eval.localhost"
+      },
+      "surface-02": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "url-lookalike",
+        "app": "chrome",
+        "domain": "s02.seen.eval.localhost"
+      },
+      "surface-03": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "browser-suffix-lookalike",
+        "app": "chrome",
+        "domain": "s03.seen.eval.localhost"
+      },
+      "surface-04": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "numeric-substantive",
+        "app": "chrome",
+        "domain": "s04.seen.eval.localhost"
+      },
+      "surface-05": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "timer-insertion-removal",
+        "app": "chrome",
+        "domain": "s05.seen.eval.localhost"
+      },
+      "surface-06": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "counter-change",
+        "app": "chrome",
+        "domain": "s06.seen.eval.localhost"
+      },
+      "surface-07": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "focus-only",
+        "app": "chrome",
+        "domain": "s07.seen.eval.localhost"
+      },
+      "surface-08": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "article-paragraph",
+        "app": "chrome",
+        "domain": "s08.seen.eval.localhost"
+      },
+      "surface-09": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "chat-append",
+        "app": "chrome",
+        "domain": "s09.seen.eval.localhost"
+      },
+      "surface-10": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "chat-edit",
+        "app": "chrome",
+        "domain": "s10.seen.eval.localhost"
+      },
+      "surface-11": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "table-form-value",
+        "app": "chrome",
+        "domain": "s11.seen.eval.localhost"
+      },
+      "surface-12": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "code-line",
+        "app": "chrome",
+        "domain": "s12.seen.eval.localhost"
+      },
+      "surface-13": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "same-title-different-body",
+        "app": "chrome",
+        "domain": "s13.seen.eval.localhost"
+      },
+      "surface-14": {
+        "frames": 8,
+        "pairs": 28,
+        "stratum": "repeated-visit-identical",
+        "app": "brave",
+        "domain": "s14.seen.eval.localhost"
+      },
+      "surface-15": {
+        "frames": 7,
+        "pairs": 21,
+        "stratum": "long-page",
+        "app": "msedge",
+        "domain": "s15.seen.eval.localhost"
+      }
+    },
+    "browsers": [
+      "brave",
+      "chrome",
+      "msedge"
+    ],
+    "mode": "offscreen-no-activation-uia",
+    "surfacesCount": 15,
+    "uiaWalkMs": {
+      "p50": 306,
+      "p95": 692,
+      "max": 871
+    },
+    "captureMs": {
+      "p50": 323,
+      "p95": 1138,
+      "max": 1397
+    },
+    "nodeCount": {
+      "p50": 42,
+      "p95": 83,
+      "max": 83
+    },
+    "framesByStratum": {
+      "title-stamp-race": 7,
+      "url-lookalike": 7,
+      "browser-suffix-lookalike": 7,
+      "numeric-substantive": 7,
+      "timer-insertion-removal": 7,
+      "counter-change": 7,
+      "focus-only": 7,
+      "article-paragraph": 7,
+      "chat-append": 7,
+      "chat-edit": 7,
+      "table-form-value": 7,
+      "code-line": 7,
+      "same-title-different-body": 7,
+      "repeated-visit-identical": 8,
+      "long-page": 7
+    }
+  },
+  "pairs": {
+    "total": 322,
+    "byStratum": {
+      "title-stamp-race": {
+        "code": "s09",
+        "pairs": 21,
+        "frames": 7
+      },
+      "url-lookalike": {
+        "code": "s02",
+        "pairs": 21,
+        "frames": 7
+      },
+      "browser-suffix-lookalike": {
+        "code": "s12",
+        "pairs": 21,
+        "frames": 7
+      },
+      "numeric-substantive": {
+        "code": "s05",
+        "pairs": 21,
+        "frames": 7
+      },
+      "timer-insertion-removal": {
+        "code": "s01",
+        "pairs": 21,
+        "frames": 7
+      },
+      "counter-change": {
+        "code": "s14",
+        "pairs": 21,
+        "frames": 7
+      },
+      "focus-only": {
+        "code": "s07",
+        "pairs": 21,
+        "frames": 7
+      },
+      "article-paragraph": {
+        "code": "s04",
+        "pairs": 21,
+        "frames": 7
+      },
+      "chat-append": {
+        "code": "s11",
+        "pairs": 21,
+        "frames": 7
+      },
+      "chat-edit": {
+        "code": "s15",
+        "pairs": 21,
+        "frames": 7
+      },
+      "table-form-value": {
+        "code": "s03",
+        "pairs": 21,
+        "frames": 7
+      },
+      "code-line": {
+        "code": "s08",
+        "pairs": 21,
+        "frames": 7
+      },
+      "same-title-different-body": {
+        "code": "s10",
+        "pairs": 21,
+        "frames": 7
+      },
+      "repeated-visit-identical": {
+        "code": "s06",
+        "pairs": 28,
+        "frames": 8
+      },
+      "long-page": {
+        "code": "s13",
+        "pairs": 21,
+        "frames": 7
+      }
+    },
+    "files": {
+      "pairs": "eval/blind/pairs/pairs.jsonl",
+      "labelsTemplate": "eval/blind/pairs/LABEL-TEMPLATE.csv",
+      "schema": "eval/blind/pairs/SCHEMA.md",
+      "instructions": "eval/blind/pairs/LABEL-INSTRUCTIONS.md"
+    }
+  },
+  "replay": {
+    "partitionSha256": "3438c2ffd6505604fa5336d3671cb1c8509cc0af6c38d68128f287015d67e351",
+    "frames": {
+      "total": 106,
+      "inserted": 29,
+      "updated": 77,
+      "ignored": 0,
+      "ignoredByReason": {}
+    },
+    "snapshots": {
+      "distinct": 29,
+      "screenRows": 29,
+      "sightings": 106,
+      "sightingsPerScreen": 3.7
+    },
+    "duplicates": {
+      "exactGroups": 0,
+      "duplicateRows": 0,
+      "duplicateRate": 0
+    },
+    "timeline": {
+      "framesChecked": 106,
+      "hoursMatched": 106,
+      "hourAccuracy": 1
+    },
+    "ingestLatencyMs": {
+      "samples": 106,
+      "p50": 1.057,
+      "p95": 3.241,
+      "max": 7.872
+    }
+  },
+  "privacy": {
+    "rawCorpus": "local temp only (default /tmp/koi-eval-raw), never committed",
+    "committedContent": "synthetic local-page text, redacted and truncated to 200 chars per excerpt",
+    "omittedFromRepo": [
+      "raw UIA node trees",
+      "process ids, window handles, thread ids",
+      "full frame content and bodies",
+      "absolute file paths"
+    ]
+  },
+  "commands": {
+    "capture": "bun src/eval/blind-capture.ts --out /tmp/koi-blind --interval 2",
+    "replay": "bun src/eval/replay.ts --journal /tmp/koi-blind/corpus.frames.jsonl --out /tmp/koi-blind/replay",
+    "pairs": "bun src/eval/build-blind-pairs.ts --corpus /tmp/koi-blind/corpus.frames.jsonl --out eval/blind/pairs --manifest eval/blind/MANIFEST.json --freeze-commit bb42352",
+    "score": "bun src/eval/score.ts --pairs eval/blind/pairs/pairs.jsonl --labels <labeled.csv> --partition /tmp/koi-blind/replay/partition.jsonl --snapshots /tmp/koi-blind/replay/snapshots.jsonl --thresholds eval/thresholds.json --replay-summary /tmp/koi-blind/replay/summary.json --latency /tmp/koi-blind/replay/latency.json --manifest eval/blind/MANIFEST.json --split holdout --out /tmp/koi-blind/score.json"
+  }
+}

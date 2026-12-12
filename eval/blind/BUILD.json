@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-11-27T11:38:02.653Z",
+  "policyFreezeCommit": "bb42352",
+  "corpus": {
+    "rawJournal": {
+      "path": "/tmp/koi-blind/journal/raw-frames.jsonl",
+      "sha256": "49c5c3d8b073049ff1a6124b132ce6eacc55876fc89a368798bbd72fee42b303",
+      "bytes": 1543403
+    },
+    "corpusFrames": {
+      "path": "/tmp/koi-blind/corpus.frames.jsonl",
+      "sha256": "c59c46c2bb8d695ba0dd9dc468fc01fc08d4db6bd4322ad8ae140ce3a767b47e",
+      "bytes": 1555414
+    },
+    "frames": 106,
+    "surfaces": 15,
+    "browsers": [
+      "brave",
+      "chrome",
+      "msedge"
+    ],
+    "captureMode": "offscreen-no-activation-uia",
+    "uiaWalkMs": {
+      "p50": 306,
+      "p95": 692,
+      "max": 871
+    },
+    "captureMs": {
+      "p50": 323,
+      "p95": 1138,
+      "max": 1397
+    }
+  },
+  "pairs": {
+    "total": 322,
+    "nonTrivial": 193,
+    "trivial": 129,
+    "nonTrivialShare": 0.5994,
+    "sha256": "ab79252005116cdfe4923074dae827dbab2c2ca49e308d7a635f940e30bb4fdb",
+    "byStratum": {
+      "title-stamp-race": {
+        "code": "s09",
+        "pairs": 21,
+        "frames": 7
+      },
+      "url-lookalike": {
+        "code": "s02",
+        "pairs": 21,
+        "frames": 7
+      },
+      "browser-suffix-lookalike": {
+        "code": "s12",
+        "pairs": 21,
+        "frames": 7
+      },
+      "numeric-substantive": {
+        "code": "s05",
+        "pairs": 21,
+        "frames": 7
+      },
+      "timer-insertion-removal": {
+        "code": "s01",
+        "pairs": 21,
+        "frames": 7
+      },
+      "counter-change": {
+        "code": "s14",
+        "pairs": 21,
+        "frames": 7
+      },
+      "focus-only": {
+        "code": "s07",
+        "pairs": 21,
+        "frames": 7
+      },
+      "article-paragraph": {
+        "code": "s04",
+        "pairs": 21,
+        "frames": 7
+      },
+      "chat-append": {
+        "code": "s11",
+        "pairs": 21,
+        "frames": 7
+      },
+      "chat-edit": {
+        "code": "s15",
+        "pairs": 21,
+        "frames": 7
+      },
+      "table-form-value": {
+        "code": "s03",
+        "pairs": 21,
+        "frames": 7
+      },
+      "code-line": {
+        "code": "s08",
+        "pairs": 21,
+        "frames": 7
+      },
+      "same-title-different-body": {
+        "code": "s10",
+        "pairs": 21,
+        "frames": 7
+      },
+      "repeated-visit-identical": {
+        "code": "s06",
+        "pairs": 28,
+        "frames": 8
+      },
+      "long-page": {
+        "code": "s13",
+        "pairs": 21,
+        "frames": 7
+      }
+    }
+  },
+  "seed": 20261128,
+  "commands": {
+    "capture": "bun src/eval/blind-capture.ts --out /tmp/koi-blind --interval 2",
+    "replay": "bun src/eval/replay.ts --journal /tmp/koi-blind/corpus.frames.jsonl --out /tmp/koi-blind/replay",
+    "pairs": "bun src/eval/build-blind-pairs.ts --corpus /tmp/koi-blind/corpus.frames.jsonl --out eval/blind/pairs --manifest eval/blind/MANIFEST.json --freeze-commit bb42352",
+    "score": "bun src/eval/score.ts --pairs eval/blind/pairs/pairs.jsonl --labels <labeled.csv> --partition /tmp/koi-blind/replay/partition.jsonl --snapshots /tmp/koi-blind/replay/snapshots.jsonl --thresholds eval/thresholds.json --replay-summary /tmp/koi-blind/replay/summary.json --latency /tmp/koi-blind/replay/latency.json --manifest eval/blind/MANIFEST.json --split holdout --out /tmp/koi-blind/score.json"
+  }
+}

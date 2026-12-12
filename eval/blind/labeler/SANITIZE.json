@@ -1,0 +1,38 @@
+{
+  "source": "eval/blind/pairs/pairs.jsonl",
+  "sourceSha256": "ab79252005116cdfe4923074dae827dbab2c2ca49e308d7a635f940e30bb4fdb",
+  "sanitized": {
+    "pairs.jsonl": {
+      "sha256": "872ce88284703d92faf56581da6261c629a1c6c66cd61fb78bfe1d21d48d95e3",
+      "bytes": 420935
+    },
+    "LABEL-TEMPLATE.csv": {
+      "sha256": "76750278b16f0c9c7877a19f103ca658a6457f9e183677938b7fbfc5bec154b5",
+      "bytes": 2268
+    },
+    "SCHEMA.md": {
+      "sha256": "2a8b761d5fa4c09bd92fb6f6f24196cfd591f260ddc5484ce80ce1aec1d8142a",
+      "bytes": 1598
+    },
+    "LABEL-INSTRUCTIONS.md": {
+      "sha256": "f96aab1918ef13767c49cbd392d01f6380bda7379bd35d46b17d0688d9e5f296",
+      "bytes": 3054
+    },
+    "PACKET-NOTE.md": {
+      "sha256": "82ff412ae64067c6887e5508d4c5d919f105e351cc5ccacfce4b0b07699aaf95",
+      "bytes": 652
+    }
+  },
+  "removedFields": [
+    "stratum",
+    "surfaceKey",
+    "domain",
+    "frameA.url",
+    "frameB.url"
+  ],
+  "rewrites": [
+    "sNN.seen.eval.localhost -> eval.local",
+    "sNN -> surface"
+  ],
+  "pairs": 322
+}

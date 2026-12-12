@@ -1,0 +1,38 @@
+{
+  "protocol": "blind-adversarial-v1",
+  "labelerTask": "task-6",
+  "frozenAt": "2026-11-27T12:00:10Z",
+  "files": {
+    "pairs.jsonl": {
+      "sha256": "872ce88284703d92faf56581da6261c629a1c6c66cd61fb78bfe1d21d48d95e3",
+      "bytes": 420935
+    },
+    "LABEL-TEMPLATE.csv": {
+      "sha256": "a00617e628c218f7fe157f49243ebcb958054e3781de0a98c3c195cfddeaf826",
+      "bytes": 6438
+    },
+    "labels.jsonl": {
+      "sha256": "abf38a376381b5a9315770ab85e2be5c4cc234a46758789fe6dc6c395eb6355d",
+      "bytes": 41622
+    },
+    "LABEL-NOTES.md": {
+      "sha256": "a01c79cdecc2a9eb57f24700074e56e1f911e615282a7a4983ad1e2c4c8af6a5",
+      "bytes": 7654
+    },
+    "PACKET-NOTE.md": {
+      "sha256": "82ff412ae64067c6887e5508d4c5d919f105e351cc5ccacfce4b0b07699aaf95",
+      "bytes": 652
+    },
+    "SANITIZE.json": {
+      "sha256": "94321ce9a797529615e5741482916efd61e227ceeab80e172a147361473e4e7f",
+      "bytes": 1043
+    }
+  },
+  "labels": {
+    "DIFFERENT_MOMENT": 128,
+    "SAME_MOMENT": 188,
+    "UNCERTAIN": 6
+  },
+  "total": 322,
+  "note": "Blind labels frozen before the scorer ran. Policy owner must not relabel."
+}

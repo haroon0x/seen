@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "protocol": "phase1-capture-identity-v1",
+  "frozenAt": "2026-11-27T10:50:00Z",
+  "status": "PRE_REGISTERED_BEFORE_LABELS",
+  "labelsAuthoritative": true,
+  "split": {
+    "trainFraction": 0.7,
+    "seed": 20261127,
+    "gateOn": "holdout"
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261127,
+    "confidence": 0.95
+  },
+  "gates": {
+    "pairwise_merge_precision": {
+      "label": "Pairwise merge precision (of pairs the policy puts in one snapshot, the share labeled same moment)",
+      "direction": "higher",
+      "point": 0.93,
+      "ciLower": 0.85
+    },
+    "pairwise_merge_recall": {
+      "label": "Pairwise merge recall (of pairs labeled same moment, the share the policy puts in one snapshot)",
+      "direction": "higher",
+      "point": 0.8,
+      "ciLower": 0.72
+    },
+    "pairwise_merge_f1": {
+      "label": "Harmonic mean of pairwise merge precision and recall",
+      "direction": "higher",
+      "point": 0.86,
+      "ciLower": 0.78
+    },
+    "false_merge_rate": {
+      "label": "Share of pairs labeled different moment that the policy wrongly puts in one snapshot",
+      "direction": "lower",
+      "point": 0.05,
+      "ciUpper": 0.1
+    },
+    "content_retention_rate": {
+      "label": "Share of substantive changed lines from distinct-moment pairs still present in the stored body of their own snapshot",
+      "direction": "higher",
+      "point": 0.98
+    },
+    "duplicate_row_rate": {
+      "label": "Exact duplicate rows per screen snapshot in the replay database (duplicate rows / screen rows)",
+      "direction": "lower",
+      "point": 0.01
+    },
+    "self_capture_rate": {
+      "label": "Koi UI rows as a share of replayed snapshots",
+      "direction": "lower",
+      "point": 0.0
+    },
+    "timeline_hour_accuracy": {
+      "label": "Share of accepted frames credited to the activity hour of their frozen capture clock",
+      "direction": "higher",
+      "point": 0.99
+    },
+    "ingest_latency_p95_ms": {
+      "label": "p95 wall time of one ingestFrame call during replay",
+      "direction": "lower",
+      "point": 50
+    },
+    "agent_uia_walk_p95_ms": {
+      "label": "p95 UIA tree walk duration measured by the Windows capture agent",
+      "direction": "lower",
+      "point": 1500
+    }
+  },
+  "stratumGates": {
+    "timer-only": {
+      "metric": "recall",
+      "min": 0.9,
+      "label": "Timer-only pairs must merge as one moment"
+    },
+    "counter-only": {
+      "metric": "recall",
+      "min": 0.9,
+      "label": "Counter-only pairs must merge as one moment"
+    },
+    "title-chrome-only": {
+      "metric": "recall",
+      "min": 0.8,
+      "label": "Window-title and chrome-only pairs must merge as one moment"
+    },
+    "focus-only": {
+      "metric": "recall",
+      "min": 0.9,
+      "label": "Focus-only pairs must merge as one moment"
+    },
+    "substantive-body": {
+      "metric": "falseMergeRate",
+      "max": 0.02,
+      "label": "Substantive paragraph changes must not merge"
+    },
+    "chat-change": {
+      "metric": "falseMergeRate",
+      "max": 0.02,
+      "label": "Changed chat messages must not merge"
+    }
+  },
+  "verdictPolicy": {
+    "minLabeledPairs": 400,
+    "maxUncertainFraction": 0.1
+  },
+  "notes": [
+    "All thresholds were fixed and committed before any real pair was labeled; the Phase 1 corpus was measured only for descriptive system metrics (latency, walk time, duplicate and self-capture counts).",
+    "Point gates apply to the holdout split. CI bounds apply to the 95% percentile bootstrap interval computed by src/eval/score.ts with the seed above.",
+    "For lower-is-better metrics the CI gate uses the upper bound of the interval.",
+    "Labels are authoritative ground truth. A model, heuristic or policy decision never overrides a label.",
+    "Changing this file after labeling starts requires a protocol amendment in eval/ACCEPTANCE.md naming the reviewer and the reason; the scored build must state which revision it used."
+  ]
+}
