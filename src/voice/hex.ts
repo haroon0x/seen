@@ -461,7 +461,13 @@ function runHex(exe: string, args: string[], timeoutMs: number): Promise<HexRun>
     let settled = false;
     let child;
     try {
-      child = spawn(exe, args, { stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
+      const isBatchFile = process.platform === "win32" && /\.(cmd|bat)$/i.test(exe);
+      child = isBatchFile
+        ? spawn("cmd.exe", ["/d", "/s", "/c", exe, ...args], {
+            stdio: ["ignore", "pipe", "pipe"],
+            windowsHide: true,
+          })
+        : spawn(exe, args, { stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
     } catch (error) {
       resolvePromise({
         stdout: "",

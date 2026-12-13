@@ -118,10 +118,11 @@ function windowsFakeSource(options: FakeHexOptions): string {
  * program needs a recognized executable extension, so this writes the fake
  * as a `.ts` script plus a `<name>.cmd` shim and returns the shim path. The
  * shim runs the Bun binary that is running the tests (`process.execPath`)
- * on the script in its own directory (`%~dp0`) and re-quotes every argument
- * with a shift loop, so an argument containing spaces, from the CLI path
- * itself or from the audio path, still arrives as a single argument. Plain
- * `%*` forwarding loses those quotes when it passes through cmd.exe.
+ * on the script in its own directory (`%~dp0`) and forwards every argument
+ * verbatim with `%*`, so a quoted argument containing spaces, from the CLI
+ * path itself or from the audio path, still arrives as a single argument.
+ * Production spawn routes `.cmd` files through cmd.exe explicitly so the
+ * quoting is done by the native executable spawn path, not batch parsing.
  * `exit /b %ERRORLEVEL%` propagates the fake exit code. CRLF line endings
  * are the standard form for batch files. POSIX keeps the shell script.
  */
@@ -132,15 +133,7 @@ export function writeFakeHex(dir: string, options: FakeHexOptions = {}, name = "
     writeFileSync(scriptPath, `${windowsFakeSource(options)}\n`, { encoding: "utf8" });
     const shimLines = [
       "@echo off",
-      "setlocal DisableDelayedExpansion",
-      'set "args="',
-      ":loop",
-      'if "%~1"=="" goto done',
-      'set args=%args% "%~1"',
-      "shift",
-      "goto loop",
-      ":done",
-      `call "${process.execPath}" "%~dp0${name}.ts" %args%`,
+      `call "${process.execPath}" "%~dp0${name}.ts" %*`,
       "exit /b %ERRORLEVEL%",
     ];
     writeFileSync(shimPath, `${shimLines.join("\r\n")}\r\n`, { encoding: "utf8" });
