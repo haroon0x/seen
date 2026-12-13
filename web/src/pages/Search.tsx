@@ -107,7 +107,7 @@ export function SearchPage() {
 
       {!debounced.trim() ? (
         <Bezel coreClassName="search-prompt">
-          <EmptyState icon={<img src="/mascot-head.png" alt="" width={40} height={40} style={{ borderRadius: 12, background: "#fbf8f2", padding: 3 }} />} title="What do you half-remember?" />
+          <EmptyState icon={<SearchIcon size={24} strokeWidth={1.3} />} title="What do you half-remember?" />
           <div className="search-suggestions">
             {["pricing", "auth", "standup", "invoice", "design review"].map((term) => (
               <button key={term} type="button" onClick={() => setQuery(term)}>

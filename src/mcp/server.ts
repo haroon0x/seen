@@ -15,7 +15,7 @@ import { closeDb, openDb } from "../db";
 import { MCP_TOOLS, ToolError, callTool, serverInstructions } from "./tools";
 
 const PROTOCOL_VERSION = "2024-11-05";
-const SERVER_INFO = { name: "seen", version: "0.1.1" } as const;
+const SERVER_INFO = { name: "seen", version: "0.1.2" } as const;
 
 const PARSE_ERROR = -32700;
 const INVALID_REQUEST = -32600;

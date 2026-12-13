@@ -1,6 +1,6 @@
 {
   "name": "seen",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "description": "Local-first screen memory: saves foreground window text (no screenshots) to one SQLite file.",
   "license": "Apache-2.0",

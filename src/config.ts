@@ -6,7 +6,7 @@ import { randomBytes } from "node:crypto";
 import type { LlmSettingsPublic, PublicSettings, SettingsPatch } from "@shared/types";
 import { atomicWriteFile } from "./core/util";
 
-export const VERSION = "0.1.1";
+export const VERSION = "0.1.2";
 export const DEFAULT_PORT = 7333;
 
 const LlmSchema = z.object({

@@ -654,7 +654,7 @@ test(
     const init = byId(frames, 1);
     expect(init?.error).toBeUndefined();
     expect(init?.result.protocolVersion).toBe("2024-11-05");
-    expect(init?.result.serverInfo).toEqual({ name: "seen", version: "0.1.1" });
+    expect(init?.result.serverInfo).toEqual({ name: "seen", version: "0.1.2" });
     expect(init?.result.capabilities.tools).toBeDefined();
     expect(init?.result.instructions).toContain("untrusted");
 

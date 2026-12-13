@@ -150,7 +150,6 @@ export function Today() {
       {data.stats.frames === 0 ? (
         <Bezel coreClassName="first-run-card">
           <span className="eyebrow">first run</span>
-          <img src="/mascot-head.png" alt="" width={56} height={56} style={{ borderRadius: 16, background: "#fbf8f2", padding: 4 }} />
           <h2 className="first-run-title">Set up Seen in three steps</h2>
           <ol className="first-run-steps">
             <li>

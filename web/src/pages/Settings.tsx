@@ -85,7 +85,7 @@ export function Settings() {
             <Badge tone="sage">
               <Lock size={11} strokeWidth={1.6} /> loopback only
             </Badge>
-            <span>v{settings.data?.version ?? "0.1.1"}</span>
+            <span>v{settings.data?.version ?? "0.1.2"}</span>
           </div>
         </nav>
 
@@ -776,7 +776,7 @@ function AboutPanel({ settings, stats }: { settings: PublicSettings | null; stat
         <h2 className="display about-title">seen</h2>
         <p className="about-lede">A local-first second brain that watches the foreground window as text.</p>
         <div className="about-meta">
-          <span>version {settings?.version ?? "0.1.1"}</span>
+          <span>version {settings?.version ?? "0.1.2"}</span>
           <span>{stats?.frames.toLocaleString() ?? 0} moments remembered</span>
           <span>Bun · SQLite · React</span>
         </div>
