@@ -3,13 +3,15 @@
  *
  * Every test drives a fake `hex` CLI, so the suite never needs the real
  * Windows Hex install, a microphone or a network. On POSIX the fake is a
- * shell script. On Windows an extensionless script cannot be spawned, so
- * the fake is a TypeScript script behind a `.cmd` shim that forwards its
- * arguments with `%*`.
+ * shell script. On Windows the fake TypeScript source is compiled to a
+ * real `.exe` with Bun, so production-style spawn quoting applies.
  * Requests are exercised through the real route handler with a temp SEEN_HOME.
  */
 
-import { chmodSync, writeFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { chmodSync, copyFileSync, existsSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 export interface FakeHexOptions {
@@ -66,11 +68,8 @@ function fakeHexBodies(options: FakeHexOptions): { statusReply: string | null; t
 
 /**
  * TypeScript source for the Windows fake CLI. It mirrors the shell script:
- * `status` prints the configured reply, and `transcribe` asserts the file
- * path from the third argument onward is one readable path and exits 9
- * otherwise. On Windows the .cmd shim layer can split a spaced path across
- * argv entries, so the arguments from the path position on are rejoined
- * with spaces before the readable-file check.
+ * `status` prints the configured reply, and `transcribe` first asserts the
+ * file path arrived as one readable third argument and exits 9 otherwise.
  * Reply bodies are embedded as JSON string literals, so quotes, spaces and
  * apostrophes in them survive untouched.
  */
@@ -98,7 +97,7 @@ function windowsFakeSource(options: FakeHexOptions): string {
     "  await print(STATUS_REPLY);",
     "  process.exitCode = STATUS_EXIT;",
     "} else if (args[0] === \"transcribe\") {",
-    "  const audioPath = args.slice(2).join(\" \");",
+    "  const audioPath = args[2];",
     "  if (!audioPath || !existsSync(audioPath)) process.exit(9);",
     "  await sleep(TRANSCRIBE_DELAY_MS);",
     "  await print(TRANSCRIBE_REPLY);",
@@ -118,29 +117,43 @@ function windowsFakeSource(options: FakeHexOptions): string {
  * shell-interpolated path or a split argv fails the test.
  *
  * On Windows there is no shebang or executable bit to rely on, and a spawned
- * program needs a recognized executable extension, so this writes the fake
- * as a `.ts` script plus a `<name>.cmd` shim and returns the shim path. The
- * shim runs the Bun binary that is running the tests (`process.execPath`)
- * on the script in its own directory (`%~dp0`) and forwards every argument
- * verbatim with `%*`, so a quoted argument containing spaces, from the CLI
- * path itself or from the audio path, still arrives as a single argument.
- * Production spawn routes `.cmd` files through cmd.exe explicitly so the
- * quoting is done by the native executable spawn path, not batch parsing.
- * `exit /b %ERRORLEVEL%` propagates the fake exit code. CRLF line endings
- * are the standard form for batch files. POSIX keeps the shell script.
+ * program needs a recognized executable extension, so this compiles the
+ * TypeScript fake to a real `<name>.exe` with Bun (cached per source
+ * variant) and copies it to the requested directory. A real executable
+ * keeps production spawn quoting intact, so an argument containing spaces,
+ * from the CLI path itself or from the audio path, arrives as a single
+ * argument exactly as it would for the real Hex binary. POSIX keeps the
+ * shell script.
  */
+const windowsExeCache = new Map<string, string>();
+let windowsExeCacheDir: string | null = null;
+
+/** Compile the Windows fake CLI to a real executable once per source variant. */
+function windowsFakeExe(source: string, name: string): string {
+  const key = createHash("sha256").update(source).digest("hex").slice(0, 16);
+  const cached = windowsExeCache.get(key);
+  if (cached && existsSync(cached)) return cached;
+  windowsExeCacheDir ??= mkdtempSync(join(tmpdir(), "seen-fake-hex-"));
+  const dir = join(windowsExeCacheDir, key);
+  mkdirSync(dir, { recursive: true });
+  const tsPath = join(dir, `${name}.ts`);
+  const exePath = join(dir, `${name}.exe`);
+  writeFileSync(tsPath, source.endsWith("\n") ? source : `${source}\n`, { encoding: "utf8" });
+  const result = spawnSync(process.execPath, ["build", tsPath, "--compile", "--outfile", exePath], {
+    encoding: "utf8",
+  });
+  if (result.status !== 0) {
+    throw new Error(`failed to build fake hex executable: ${result.stderr}`);
+  }
+  windowsExeCache.set(key, exePath);
+  return exePath;
+}
+
 export function writeFakeHex(dir: string, options: FakeHexOptions = {}, name = "fake-hex"): string {
   if (process.platform === "win32") {
-    const scriptPath = join(dir, `${name}.ts`);
-    const shimPath = join(dir, `${name}.cmd`);
-    writeFileSync(scriptPath, `${windowsFakeSource(options)}\n`, { encoding: "utf8" });
-    const shimLines = [
-      "@echo off",
-      `call "${process.execPath}" "%~dp0${name}.ts" %*`,
-      "exit /b %ERRORLEVEL%",
-    ];
-    writeFileSync(shimPath, `${shimLines.join("\r\n")}\r\n`, { encoding: "utf8" });
-    return shimPath;
+    const exePath = join(dir, `${name}.exe`);
+    copyFileSync(windowsFakeExe(windowsFakeSource(options), name), exePath);
+    return exePath;
   }
   const path = join(dir, name);
   const bodies = fakeHexBodies(options);
