@@ -14,6 +14,7 @@ import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { closeDb, openDb, type DB } from "../src/db/index";
+import { closeDbAndRemoveTempHome } from "./temp-cleanup";
 import { callTool, MCP_TOOLS, serverInstructions } from "../src/mcp/tools";
 import { mcpSnippets } from "../src/mcp/install";
 
@@ -250,8 +251,7 @@ db.query("INSERT INTO time_ledger(hour_ts, app, domain, title, seconds) VALUES (
 );
 
 afterAll(() => {
-  closeDb(db);
-  rmSync(home, { recursive: true, force: true });
+  closeDbAndRemoveTempHome(db, home);
 });
 
 // ---------------------------------------------------------------- harness

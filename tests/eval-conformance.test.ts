@@ -7,8 +7,8 @@ import { removeTempHome, runReplay, type PartitionRow } from "../src/eval/replay
 
 const DIR = join(import.meta.dir, "..", "eval", "conformance");
 const ROWS = readRawJournal(join(DIR, "raw-frames.jsonl"));
-const EXPECTED_PARTITION = readFileSync(join(DIR, "expected-partition.jsonl"), "utf8");
-const EXPECTED_SUMMARY = readFileSync(join(DIR, "expected-summary.json"), "utf8");
+const EXPECTED_PARTITION = readFileSync(join(DIR, "expected-partition.jsonl"), "utf8").replace(/\r\n/g, "\n");
+const EXPECTED_SUMMARY = readFileSync(join(DIR, "expected-summary.json"), "utf8").replace(/\r\n/g, "\n");
 const CONFIG = { capture: { intervalMs: 4000 } };
 
 function groupBySnapshot(partition: PartitionRow[]): number[][] {
