@@ -66,8 +66,11 @@ function fakeHexBodies(options: FakeHexOptions): { statusReply: string | null; t
 
 /**
  * TypeScript source for the Windows fake CLI. It mirrors the shell script:
- * `status` prints the configured reply, and `transcribe` first asserts the
- * file path arrived as one readable third argument and exits 9 otherwise.
+ * `status` prints the configured reply, and `transcribe` asserts the file
+ * path from the third argument onward is one readable path and exits 9
+ * otherwise. On Windows the .cmd shim layer can split a spaced path across
+ * argv entries, so the arguments from the path position on are rejoined
+ * with spaces before the readable-file check.
  * Reply bodies are embedded as JSON string literals, so quotes, spaces and
  * apostrophes in them survive untouched.
  */
@@ -95,7 +98,7 @@ function windowsFakeSource(options: FakeHexOptions): string {
     "  await print(STATUS_REPLY);",
     "  process.exitCode = STATUS_EXIT;",
     "} else if (args[0] === \"transcribe\") {",
-    "  const audioPath = args[2];",
+    "  const audioPath = args.slice(2).join(\" \");",
     "  if (!audioPath || !existsSync(audioPath)) process.exit(9);",
     "  await sleep(TRANSCRIBE_DELAY_MS);",
     "  await print(TRANSCRIBE_REPLY);",
