@@ -462,12 +462,19 @@ function runHex(exe: string, args: string[], timeoutMs: number): Promise<HexRun>
     let child;
     try {
       const isBatchFile = process.platform === "win32" && /\.(cmd|bat)$/i.test(exe);
-      child = isBatchFile
-        ? spawn("cmd.exe", ["/d", "/s", "/c", exe, ...args], {
-            stdio: ["ignore", "pipe", "pipe"],
-            windowsHide: true,
-          })
-        : spawn(exe, args, { stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
+      if (isBatchFile) {
+        // Batch files cannot be spawned directly with argv quoting intact.
+        // Build the command line with every token quoted and let cmd.exe
+        // parse it: /c strips the outer quotes and runs the inner command,
+        // preserving each quoted argument as one argv entry in the child.
+        const commandLine = [`"${exe}"`, ...args.map((a) => `"${a.replace(/"/g, "")}"`)].join(" ");
+        child = spawn("cmd.exe", ["/d", "/c", commandLine], {
+          stdio: ["ignore", "pipe", "pipe"],
+          windowsHide: true,
+        });
+      } else {
+        child = spawn(exe, args, { stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
+      }
     } catch (error) {
       resolvePromise({
         stdout: "",
