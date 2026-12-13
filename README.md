@@ -87,6 +87,9 @@ seen ask what was I working on
 seen doctor
 ```
 
+Watch the 36 second tour: [demo/seen-demo.mp4](demo/seen-demo.mp4)
+(seeded fictional data, no model configured).
+
 ## Privacy
 
 - Everything sits in a plaintext SQLite file in `~/.seen`, so use full
