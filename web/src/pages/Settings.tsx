@@ -484,7 +484,7 @@ function CapturePanel({
             </div>
             <Switch checked={redaction} onChange={setRedaction} label="Redact secrets" />
           </div>
-          <Field label="blocked apps" hint="Seen, Koi and Goldfish are always skipped.">
+          <Field label="blocked apps" hint="Seen windows are always skipped, along with legacy Koi and Goldfish windows.">
             <textarea rows={2} value={apps} onChange={(event) => setApps(event.target.value)} placeholder="1Password, Banking" />
           </Field>
           <Field label="blocked domains" hint="Matches the domain and its subdomains.">
@@ -608,7 +608,7 @@ function McpPanel({ onToast }: { onToast: (message: string, tone?: "neutral" | "
       <Bezel coreClassName="settings-card">
         <SectionHead
           title="Other agents can read Seen"
-          body="Read-only stdio JSON-RPC. Same tools as Goldfish."
+          body="Read-only stdio JSON-RPC. Tool names agents already know from other screen-memory tools."
           action={<Badge tone="sage"><Network size={11} strokeWidth={1.6} /> 19 tools</Badge>}
         />
         <div className="mcp-clients">
@@ -783,7 +783,7 @@ function AboutPanel({ settings, stats }: { settings: PublicSettings | null; stat
       </Bezel>
 
       <Bezel coreClassName="settings-card">
-        <SectionHead title="What it fixes" body="A clean-room build of the Goldfish record, with the trust gaps closed." />
+        <SectionHead title="What it fixes" body="Written from scratch from observed behavior, with the trust gaps closed." />
         <div className="fix-list">
           <div>
             <Check size={15} strokeWidth={1.8} />
