@@ -29,6 +29,33 @@ import {
 let root: string;
 const savedEnv: Record<string, string | undefined> = {};
 
+/**
+ * Remove the per-test root, retrying briefly on Windows while a killed fake
+ * CLI process settles. The timeout tests kill the wrapper process, and the
+ * fake behind it may still be exiting when cleanup runs.
+ */
+function removeTestRoot(path: string): void {
+  let lastError: unknown = null;
+  for (let attempt = 0; attempt < 10; attempt += 1) {
+    try {
+      rmSync(path, { recursive: true, force: true });
+      return;
+    } catch (error) {
+      lastError = error;
+      const code = (error as NodeJS.ErrnoException).code;
+      if (process.platform !== "win32" || (code !== "EBUSY" && code !== "EPERM" && code !== "EACCES")) {
+        throw error;
+      }
+      try {
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 50 * (attempt + 1));
+      } catch {
+        // The pause is best effort; the next removal attempt still applies.
+      }
+    }
+  }
+  throw lastError;
+}
+
 beforeAll(() => {
   savedEnv.SEEN_HOME = process.env.SEEN_HOME;
   savedEnv.SEEN_HEX_CLI = process.env.SEEN_HEX_CLI;
@@ -48,7 +75,7 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  rmSync(root, { recursive: true, force: true });
+  removeTestRoot(root);
 });
 
 function baseConfig(): SeenConfig {

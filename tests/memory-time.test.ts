@@ -1,9 +1,10 @@
 import { afterAll, beforeEach, describe, expect, test } from "bun:test";
 import type { TimeReport } from "@shared/types";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { closeDb, openDb, type DB } from "../src/db/index";
+import { openDb, type DB } from "../src/db/index";
+import { closeDbAndRemoveTempHome } from "./temp-cleanup";
 import { addDays, dateKey, startOfDay, startOfMonth, startOfWeek } from "../src/core/time";
 import {
   UNCLASSIFIED_PROJECT,
@@ -19,8 +20,8 @@ process.env.SEEN_HOME = home;
 const db: DB = openDb(join(home, "seen.db"));
 
 afterAll(() => {
-  closeDb(db);
-  rmSync(home, { recursive: true, force: true });
+  if (process.env.SEEN_HOME === home) delete process.env.SEEN_HOME;
+  closeDbAndRemoveTempHome(db, home);
 });
 
 beforeEach(() => {

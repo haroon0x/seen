@@ -355,6 +355,10 @@ function prepareAudioPath(
   const direct = toWindowsPath(audioPath);
   if (direct) return direct;
 
+  // Already a Windows path (Seen running natively on Windows): the Windows
+  // binary can open it as-is, so no temp copy or wslpath conversion applies.
+  if (DRIVE_PATH_RE.test(audioPath) || audioPath.startsWith("\\\\")) return audioPath;
+
   // A POSIX temp (for example /tmp) is invisible to a Windows binary. Move it
   // next to the Hex install when possible, else ask wslpath for a UNC path.
   const windowsTempDir = windowsTempDirForCli(cli.path);

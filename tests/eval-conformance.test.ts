@@ -1,9 +1,9 @@
 import { describe, expect, it } from "bun:test";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { parseRawJournal, readRawJournal } from "../src/eval/rawframe";
-import { runReplay, type PartitionRow } from "../src/eval/replay";
+import { removeTempHome, runReplay, type PartitionRow } from "../src/eval/replay";
 
 const DIR = join(import.meta.dir, "..", "eval", "conformance");
 const ROWS = readRawJournal(join(DIR, "raw-frames.jsonl"));
@@ -112,7 +112,9 @@ describe("conformance fixture: capture identity", () => {
       expect(second.summary.frames.inserted).toBe(0);
       expect(groupBySnapshot(second.partition)).toEqual(groupBySnapshot(first.partition));
     } finally {
-      rmSync(home, { recursive: true, force: true });
+      // runReplay has closed its database handle before returning; the
+      // helper finishes the release on Windows before removing the home.
+      removeTempHome(home);
     }
   });
 
@@ -137,7 +139,9 @@ describe("conformance fixture: capture identity", () => {
       expect(normalize(combined)).toEqual(groupBySnapshot(whole.partition));
       expect(secondHalf.summary.frames.inserted).toBeLessThanOrEqual(whole.summary.snapshots.distinct);
     } finally {
-      rmSync(home, { recursive: true, force: true });
+      // runReplay has closed its database handle before returning; the
+      // helper finishes the release on Windows before removing the home.
+      removeTempHome(home);
     }
   });
 });

@@ -1,10 +1,11 @@
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { Frame } from "@shared/types";
 import { loadConfig } from "../src/config";
-import { openDb, closeDb, type DB } from "../src/db";
+import { openDb, type DB } from "../src/db";
+import { closeDbAndRemoveTempHome } from "./temp-cleanup";
 import { createMockLLM } from "../src/llm/mock";
 import { extractLoops } from "../src/derive/loops";
 
@@ -60,9 +61,8 @@ describe("open-loop extraction", () => {
   });
 
   afterEach(() => {
-    closeDb(db);
-    delete process.env.SEEN_HOME;
-    rmSync(home, { recursive: true, force: true });
+    if (process.env.SEEN_HOME === home) delete process.env.SEEN_HOME;
+    closeDbAndRemoveTempHome(db, home);
   });
 
   test("inserts validated loops and drops invented citations", async () => {

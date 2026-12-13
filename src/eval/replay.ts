@@ -205,6 +205,49 @@ function jsonLine(value: unknown): string {
   return JSON.stringify(value);
 }
 
+function sleepSyncMs(ms: number): void {
+  try {
+    Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+  } catch {
+    // Synchronous sleep is only a retry pause; removal can proceed without it.
+  }
+}
+
+/**
+ * Remove a temp home, retrying on Windows while SQLite handles settle.
+ *
+ * Callers close their database before calling this. On Windows a closed Bun
+ * SQLite database does not always release its file at once: prepared
+ * statements that fell out of the query cache can keep the connection alive
+ * until they are collected, and Windows refuses to delete a directory whose
+ * database file is still open (EBUSY). Forcing a GC cycle finalizes those
+ * unreachable statements, and the bounded retry covers a handle that is
+ * still closing. POSIX removal succeeds on the first attempt, as before.
+ */
+export function removeTempHome(path: string): void {
+  let lastError: unknown = null;
+  for (let attempt = 0; attempt < 10; attempt += 1) {
+    try {
+      rmSync(path, { recursive: true, force: true });
+      return;
+    } catch (error) {
+      lastError = error;
+      const code = (error as NodeJS.ErrnoException).code;
+      if (process.platform !== "win32" || (code !== "EBUSY" && code !== "EPERM" && code !== "EACCES")) {
+        throw error;
+      }
+      const bun = (globalThis as { Bun?: { gc?: (force: boolean) => unknown } }).Bun;
+      try {
+        bun?.gc?.(true);
+      } catch {
+        // GC is best effort; the retry below still applies.
+      }
+      sleepSyncMs(50 * (attempt + 1));
+    }
+  }
+  throw lastError;
+}
+
 export function runReplay(options: ReplayOptions): ReplayResult {
   const rows = options.rows;
   if (rows.length === 0) throw new Error("replay needs at least one raw journal row");
@@ -322,9 +365,12 @@ export function runReplay(options: ReplayOptions): ReplayResult {
     };
   } finally {
     if (db) closeDb(db);
+    // Drop the last reference before removal so unreachable SQLite
+    // statements can be collected on Windows (see removeTempHome).
+    db = null;
     if (previousHome === undefined) delete process.env.SEEN_HOME;
     else process.env.SEEN_HOME = previousHome;
-    if (ownsHome && !options.keepHome) rmSync(home, { recursive: true, force: true });
+    if (ownsHome && !options.keepHome) removeTempHome(home);
   }
 }
 

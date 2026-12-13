@@ -1,11 +1,12 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { Trust } from "@shared/types";
 import type { SeenConfig } from "../src/config";
-import { closeDb, openDb, type DB } from "../src/db";
+import { openDb, type DB } from "../src/db";
 import type { LogFn, LogLevel } from "../src/core/logger";
 import { domainFromUrl, newId, sha256Hex, surfaceFor } from "../src/core/util";
+import { closeDbAndRemoveTempHome } from "./temp-cleanup";
 
 export interface TempDatabase {
   db: DB;
@@ -27,8 +28,7 @@ export function makeTempDb(): TempDatabase {
     close() {
       if (closed) return;
       closed = true;
-      closeDb(db);
-      rmSync(dir, { recursive: true, force: true });
+      closeDbAndRemoveTempHome(db, dir);
     },
   };
 }

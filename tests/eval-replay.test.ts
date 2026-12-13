@@ -1,5 +1,5 @@
 import { describe, expect, it } from "bun:test";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { CaptureFrame } from "@shared/types";
@@ -12,7 +12,7 @@ import {
   resolveFrame,
   type RawJournalRow,
 } from "../src/eval/rawframe";
-import { runReplay, shuffled, replayPlan, type PartitionRow } from "../src/eval/replay";
+import { removeTempHome, runReplay, shuffled, replayPlan, type PartitionRow } from "../src/eval/replay";
 
 const FIXTURE = join(import.meta.dir, "..", "eval", "fixtures", "raw-journal.fixture.jsonl");
 const FIXTURE_TEXT = readFileSync(FIXTURE, "utf8");
@@ -176,7 +176,9 @@ describe("replay determinism and identity decisions", () => {
       };
       expect([...mapOf(second.partition).entries()]).toEqual([...mapOf(first.partition).entries()]);
     } finally {
-      rmSync(home, { recursive: true, force: true });
+      // runReplay has closed its database handle before returning; the
+      // helper finishes the release on Windows before removing the home.
+      removeTempHome(home);
     }
   });
 

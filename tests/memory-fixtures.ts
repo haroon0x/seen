@@ -5,13 +5,14 @@
  * these tests reads or writes ~/.seen.
  */
 
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { Trust } from "@shared/types";
 import { loadConfig, type SeenConfig } from "../src/config";
-import { closeDb, openDb, type DB } from "../src/db";
+import { openDb, type DB } from "../src/db";
 import { sha256Hex, surfaceFor } from "../src/core/util";
+import { closeDbAndRemoveTempHome } from "./temp-cleanup";
 
 export interface TestContext {
   db: DB;
@@ -29,9 +30,10 @@ export function createTestContext(): TestContext {
   return { db, config, home, dbFile };
 }
 
-export function destroyTestContext(ctx: TestContext): void {
-  closeDb(ctx.db);
-  rmSync(ctx.home, { recursive: true, force: true });
+export function destroyTestContext(ctx: TestContext | undefined): void {
+  if (!ctx) return;
+  if (process.env.SEEN_HOME === ctx.home) delete process.env.SEEN_HOME;
+  closeDbAndRemoveTempHome(ctx.db, ctx.home);
 }
 
 /** Copy a config with overrides, keeping the rest of the parsed defaults. */

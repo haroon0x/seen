@@ -6,10 +6,11 @@
  */
 
 import { afterEach, beforeEach, describe, expect, it } from "bun:test";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { createSeenServer, type SeenServerHandle } from "../src/server";
+import { removeTempHome } from "./temp-cleanup";
 
 let home: string;
 let server: SeenServerHandle;
@@ -22,8 +23,8 @@ beforeEach(async () => {
 
 afterEach(async () => {
   await server.stop();
-  rmSync(home, { recursive: true, force: true });
-  delete process.env.SEEN_HOME;
+  if (process.env.SEEN_HOME === home) delete process.env.SEEN_HOME;
+  removeTempHome(home);
 });
 
 describe("local API auth", () => {

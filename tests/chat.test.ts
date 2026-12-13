@@ -8,12 +8,13 @@
  */
 
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { ChatEvent } from "@shared/types";
 import { loadConfig, readIdentity, writeIdentity, type SeenConfig } from "../src/config";
-import { closeDb, openDb, type DB } from "../src/db";
+import { openDb, type DB } from "../src/db";
+import { closeDbAndRemoveTempHome } from "./temp-cleanup";
 import { createLLM } from "../src/llm";
 import { createMockLLM } from "../src/llm/mock";
 import { nowSec } from "../src/core/util";
@@ -43,9 +44,8 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  closeDb(ctx.db);
-  rmSync(ctx.home, { recursive: true, force: true });
-  delete process.env.SEEN_HOME;
+  if (process.env.SEEN_HOME === ctx.home) delete process.env.SEEN_HOME;
+  closeDbAndRemoveTempHome(ctx.db, ctx.home);
 });
 
 function seedFrame(app: string, title: string, content: string, capturedAt = nowSec() - 60): string {
